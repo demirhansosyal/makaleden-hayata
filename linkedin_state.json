@@ -579,6 +579,21 @@
       "due": "2026-11-30T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b0ab0100a3bd455b42660e6"
+    },
+    {
+      "text": "Uyku süresini konuşurken genellikle kaç saat yattığımıza odaklanıyoruz; peki bu sürenin uzun vadeli sağlık göstergeleriyle bağını ne kadar inceliyoruz?\n\nGenellikle sağlıklı yetişkinleri inceleyen prospektif kohort çalışmalarının yer aldığı bir sistematik derleme ve doz-yanıt meta-analizi, uzun uyku süresi ile çeşitli sağlık sonuçları arasındaki ilişkiyi değerlendirdi. Araştırmada katılımcılar başlangıçta uzun ve normal uyku süresi olarak kategorize edildi.\n\nBulgulara göre, normal uyku süresine kıyasla uzun uyku süresi olan bireylerde inme riski için havuzlanmış göreli risk (RR) 1,46 (%95 güven aralığı 1,26-1,69) olarak bulundu. Göreli risk, iki grup arasındaki olay görülme hızını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performans artışına uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen verilerin büyük ölçüde gözlemsel kohort niteliğinde olmasına dayanır.\n\nBenim çıkarımım, uyku takibini yalnızca tek bir geceye sıkıştırmamak. Bu hafta yatış ve kalkış saatlerinizi not edebilir; rutininizdeki dalgalanmaları fark etme aracı olarak kullanabilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28890167/",
+      "title": "Uzun Uyku Süresi",
+      "stat": "RR 1,46",
+      "stat_label": "Normal uykuya kıyasla inme riski",
+      "finding": "137 prospektif kohort çalışmasından 5.134.036 katılımcıyla yapılan meta-analizde uzun uyku inme riskini artırdı (RR 1,46; %95 GA 1,26-1,69).",
+      "interpretation": "Gözlemsel bulgular uyku süresi ile inme riski arasında ilişki gösterir ancak nedensellik kanıtlamaz ve atletik performansa uyarlanamaz.",
+      "limitation": "Analiz edilen verilerin büyük ölçüde gözlemsel kohort çalışmalarına dayanması.",
+      "skip": false,
+      "pmid": "28890167",
+      "source_title": "Long sleep duration and health outcomes: A systematic review, meta-analysis and meta-regression.",
+      "year": "2018",
+      "due": "2026-12-01T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
