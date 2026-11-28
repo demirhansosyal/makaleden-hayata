@@ -595,6 +595,21 @@
       "due": "2026-12-01T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b0b3d9464285fb33736f744"
+    },
+    {
+      "text": "Meme kanseri yükünü ve beslenme alışkanlıklarını incelerken, uzun vadeli diyet kalıplarının rolü sıkça merak edilir. PREDIMED çalışması kapsamında, İspanya'daki birincil sağlık merkezlerinde yürütülen 1:1:1 oranında randomize, tek kör ve kontrollü alan çalışmasında, yüksek kardiyovasküler risk taşıyan 60 ila 80 yaş arasındaki 4282 kadın katılımcı değerlendirildi.\n\nOrtalama 4,8 yıllık takip süresi sonrasında, ek sızma zeytinyağı ile zenginleştirilmiş Akdeniz diyeti grubunda gözlenen oran bin kişi-yılı başına 1,1 iken, kontrol grubunda 2,9 olarak saptandı. Kontrol grubuna kıyasla çok değişkenli ayarlanan tehlike oranı (HR) ek sızma zeytinyağı grubu için 0,32 (%95 güven aralığı 0,13-0,79) olarak bulundu. Tehlike oranı (HR), zaman içindeki bağıl olay gerçekleşme hızını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu bulgular randomize kontrollü çalışmalara dayanır ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, sonuçların az sayıdaki vaka olayına dayanmasıdır.\n\nBenim çıkarımım, tabağımızdaki yağ kalitesini göz ardı etmemek. Öğünlerinizde zeytinyağı gibi kaliteli yağ kaynaklarına yer vererek çeşitlilik yaratabilirsiniz.\n\n#Beslenme #SağlıklıYaşam #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26365989/",
+      "title": "Akdeniz Diyeti ve Meme Kanseri Riski",
+      "stat": "HR 0,32",
+      "stat_label": "Ek Sızma Zeytinyağı Grubu Tehlike Oranı (Kontrole Karşı)",
+      "finding": "Takip süresince bin kişi-yılı başına olay oranı ek sızma zeytinyağı grubunda 1,1, kontrol grubunda 2,9 oldu.",
+      "interpretation": "Bu sonuçlar uzun vadeli diyet kalıplarının önemini destekler; ancak doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "Sonuçlar az sayıdaki vaka olayına dayanmaktadır.",
+      "skip": false,
+      "pmid": "26365989",
+      "source_title": "Mediterranean Diet and Invasive Breast Cancer Risk Among Women at High Cardiovascular Risk in the PREDIMED Trial: A Randomized Clinical Trial.",
+      "year": "2015",
+      "due": "2026-12-01T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
