@@ -627,6 +627,21 @@
       "due": "2026-12-02T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b0c026bb0c89c1e601ecd09"
+    },
+    {
+      "text": "Uyku süresini konuşurken genellikle kaç saat yattığımıza odaklanıyoruz; peki bu sürenin uzun vadeli sağlık göstergeleriyle bağını ne kadar inceliyoruz?\n\nSağlıklı popülasyonları inceleyen prospektif kohort çalışmalarının yer aldığı sistematik derleme ve doz-yanıt meta-analizi, uyku süresi ile kardiyovasküler olaylar ve ölüm arasındaki ilişkileri değerlendirdi (74 çalışma, 3.340.684 katılımcı).\n\nBulgulara göre, günde 8 saatten fazla uyuyan bireylerde tüm nedenlere bağlı ölüm için risk oranı (RR), 9 saatlik uyku için 1,14 (%95 güven aralığı 1,05-1,25), 10 saatlik uyku için 1,30 (%95 güven aralığı 1,19-1,42) ve 11 saatlik uyku için 1,47 (%95 güven aralığı 1,33-1,64) olarak bulundu; 7 saatten az uyku için anlamlı fark saptanmadı. Risk oranı, iki grup arasındaki olay görülme hızını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler prospektif kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, verilerin öz bildirime dayalı olmasından kaynaklanabilir.\n\nBenim çıkarımım, uyku takibini yalnızca tek bir geceye sıkıştırmamak. Bu hafta yatış ve kalkış saatlerinizi not edebilir; rutininizdeki dalgalanmaları fark etme aracı olarak kullanabilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30371228/",
+      "title": "Uyku Süresi ve Sağlık İlişkisi",
+      "stat": "1.47",
+      "stat_label": "11 saat uyku için tüm nedenlere bağlı ölüm risk oranı (RR)",
+      "finding": "Günde 8 saatten fazla uyuyan bireylerde risk oranı 11 saat için 1,47 (%95 GA 1,33-1,64) olarak bulundu.",
+      "interpretation": "Önerilen uyku sürelerinin dışına çıkmak uzun vadeli risklerle ilişki gösterebilir.",
+      "limitation": "Çalışmadaki uyku sürelerinin büyük ölçüde öz bildirime dayalı olması.",
+      "skip": false,
+      "pmid": "30371228",
+      "source_title": "Self-Reported Sleep Duration and Quality and Cardiovascular Disease and Mortality: A Dose-Response Meta-Analysis.",
+      "year": "2018",
+      "due": "2026-12-02T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
