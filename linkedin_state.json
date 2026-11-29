@@ -611,6 +611,21 @@
       "due": "2026-12-01T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b0b3dc35e276ead9fd1a061"
+    },
+    {
+      "text": "Günlük hareket miktarımızın ruh sağlığımız üzerindeki rolünü değerlendirirken, aktivitenin nasıl ölçüldüğü kritik bir önem taşır. Geniş ölçekli genom çapında ilişki çalışmaları (GWAS) ve iki örneklemli Mendelyen randomizasyon yöntemi kullanılarak yürütülen bu genetik bilgilendirilmiş araştırmada, objektivite temelli fiziksel aktivite ile majör depresif bozukluk (MDB) arasındaki iki yönlü ilişkiler incelendi.\n\nAraştırmada elde edilen bulgular, ivmeölçer tabanlı objektif fiziksel aktivite ile MDB riski arasında anlamlı bir koruyucu ilişki bulunduğunu gösterdi (olasılık oranı [OR], ortalama ivmedeki her 1 standart sapmalık artış başına MDB için 0,74; %95 güven aralığı, 0,59-0,92; P = 0,006). Buna karşın, kendi bildirimine dayalı fiziksel aktivite ölçümlerinde benzer bir anlamlı ilişki saptanmadı. Olasılık oranı (OR), iki grup arasındaki oranları kıyaslayan bir istatistiksel metrik olup, mutlak olasılık anlamına gelmez. Bu veriler gözlemsel kohort verilerine dayanan genetik araçlara dayanır; dolayısıyla yalnızca birliktelik işareti taşır, nedensellik kesinleştirilemez ve bu sonuçlar doğrudan atletik performans artışına uyarlanamaz. Çalışmanın bir kısıtlılığı, kullanılan verilerin büyük gözlemsel kohortlardan elde edilmesinden kaynaklanan metodolojik sınırlılıklardır.\n\nBenim çıkarımım, fiziksel aktiviteyi yalnızca öz bildirime dayalı tahminlerle geçiştirmemek. Günlük adımlarınızı veya hareket sürelerinizi dijital araçlarla objektif olarak takip edebilirsiniz.\n\n#SporBilimi #AktifYaşam #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30673066/",
+      "title": "Fiziksel Aktivite ve Depresyon İlişkisi",
+      "stat": "OR 0,74",
+      "stat_label": "MDB için ivmeölçer tabanlı aktivite başına",
+      "finding": "Mendelyen randomizasyon bulguları, ivmeölçer tabanlı objektif aktivite artışının MDB riskine karşı koruyucu olduğunu gösterdi (OR 0,74; %95 GA 0,59-0,92).",
+      "interpretation": "Objektif aktivite takibi, zihinsel sağlık stratejilerinde önleyici bir hedef olarak değerlendirilebilir.",
+      "limitation": "Analiz edilen genetik veri kaynaklarının büyük gözlemsel kohortlara dayanması metodolojik kısıtlılık oluşturur.",
+      "skip": false,
+      "pmid": "30673066",
+      "source_title": "Assessment of Bidirectional Relationships Between Physical Activity and Depression Among Adults: A 2-Sample Mendelian Randomization Study.",
+      "year": "2019",
+      "due": "2026-12-02T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
