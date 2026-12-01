@@ -643,6 +643,21 @@
       "due": "2026-12-02T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b0c94cafdca5b4894039e9c"
+    },
+    {
+      "text": "Kalp sağlığını korumada beslenme tercihlerini konuşurken genellikle tek bir besin öğesine odaklanıyoruz; peki bu kalıpların uzun vadeli sağlık sonuçlarıyla bağını ne kadar inceliyoruz?\n\nProspektif çalışmalar ve randomize kontrollü çalışmaları (RCT) içeren bir meta-analiz, Akdeniz diyeti uyumu ile kardiyovasküler hastalık (KVH) insidansı ve mortalitesi arasındaki ilişkiyi inceledi. Araştırmada en yüksek uyum quantile grubundaki bireyler, en az uyum gösterenlerle karşılaştırıldı.\n\nBulgulara göre, diyet uyumunun en yüksek olduğu grupta KVH insidansı için göreli risk (RR) 0,76 (%95 güven aralığı: 0,68, 0,83) olarak bulundu. Göreli risk, iki grup arasındaki olay görülme hızını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel çalışmalar ve randomize kontrollü çalışmalara dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, dahil edilen çalışmaların Haziran 2014'e kadar olan PubMed verileriyle sınırlı olmasıdır.\n\nBenim çıkarımım, beslenmeyi tek bir öğeye indirgememek. Tabağınızda zeytinyağı, sebze, meyve ve baklagillere yer vererek kalıbı bütününde zenginleştirebilirsiniz.\n\n#Beslenme #KalpSağlığı #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26528631/",
+      "title": "Akdeniz Diyeti ve Kalp Sağlığı",
+      "stat": "RR: 0.76",
+      "stat_label": "En yüksek uyum grubunda KVH insidansı (%95 GA: 0.68-0.83)",
+      "finding": "En yüksek uyum quantile grubundaki bireylerde KVH insidansı için RR 0.76 (%95 GA: 0.68, 0.83) olarak saptandı.",
+      "interpretation": "Akdeniz diyeti kalıbı, kardiyovasküler riskin yönetilmesinde destekleyici bir beslenme modeli olarak değerlendirilebilir.",
+      "limitation": "Dahil edilen çalışmaların Haziran 2014'e kadar olan PubMed verileriyle sınırlı olması.",
+      "skip": false,
+      "pmid": "26528631",
+      "source_title": "A comprehensive meta-analysis on evidence of Mediterranean diet and cardiovascular disease: Are individual components equal?",
+      "year": "2017",
+      "due": "2026-12-03T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
