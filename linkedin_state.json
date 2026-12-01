@@ -659,6 +659,21 @@
       "due": "2026-12-03T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b0f2297a4c434a2f00aa438"
+    },
+    {
+      "text": "Kardiyovasküler kapasiteyi artırırken antrenman yöntemlerinin etkilerini incelemek antrenman planlamasında rehberlik eder; peki farklı protokoller bu kapasiteyi nasıl değiştirir?\n\nAltı elektronik veri tabanında taranan kontrollü çalışmaları içeren bir sistematik derleme ve meta-analiz, 18-45 yaş aralığındaki 723 sağlıklı yetişkini (ortalama yaş 25,1 yıl, başlangıç kondisyonu 40,8 mL·kg⁻¹·min⁻¹) inceleyerek yüksek şiddetli aralıklı antrenman (HIT) ile geleneksel dayanıklılık antrenmanının maksimal oksijen tüketimi (VO2max) üzerindeki etkilerini değerlendirdi. Olasılıksal büyüklük tabanlı çıkarımlar için küçük, orta ve büyük değişimler sırasıyla 0,2, 0,6 ve 1,2 olarak standartlaştırıldı.\n\nBulgulara göre, kontrol grubuna kıyasla yüksek şiddetli aralıklı antrenman grubunda VO2max düzeyinde büyük bir iyileşme (5,5 mL·kg⁻¹·min⁻¹; %95 güven aralığı ±1,2 mL·kg⁻¹·min⁻¹) saptandı. Bu veriler kontrollü çalışmalara dayanır ve doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen bazı alt gruplarda verilerin değişkenlik göstermesidir.\n\nBenim çıkarımım, antrenman rutininizi tekdüze tutmamak. Programınıza kısa süreli yüksek şiddetli yüklenmeler ekleyerek çeşitlilik sağlayabilirsiniz.\n\n#SporBilimi #AktifYaşam #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26243014/",
+      "title": "Dayanıklılık ve HIT Antrenmanının VO2max Üzerine Etkisi",
+      "stat": "5,5 mL·kg⁻¹·min⁻¹",
+      "stat_label": "Kontrol grubuna kıyasla HIT ile VO2max artışı",
+      "finding": "Yüksek şiddetli aralıklı antrenman ile kontrol grubuna kıyasla VO2max düzeyinde 5,5 mL·kg⁻¹·min⁻¹ artış görüldü.",
+      "interpretation": "Bu bulgular dikkatle değerlendirildiğinde, antrenman çeşitliliğinin kondisyon gelişiminde destekleyici olabileceği söylenebilir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, analiz edilen bazı alt gruplarda verilerin değişkenlik göstermesidir.",
+      "skip": false,
+      "pmid": "26243014",
+      "source_title": "Effectiveness of High-Intensity Interval Training (HIT) and Continuous Endurance Training for VO2max Improvements: A Systematic Review and Meta-Analysis of Controlled Trials.",
+      "year": "2015",
+      "due": "2026-12-03T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
