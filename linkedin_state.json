@@ -675,6 +675,21 @@
       "due": "2026-12-03T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b0f22b1786142508d663139"
+    },
+    {
+      "text": "Gebelik sürecinde uyku kalitesindeki değişimler sıkça merak edilir; peki bu süreçte yaşanan dalgalanmalar hangi düzeydedir?\n\nToplam 11.002 katılımcıyı içeren 24 makalenin analiz edildiği bu meta-analiz çalışmasında, Pittsburgh uyku kalitesi indeksi (PSQI) kullanılarak gebelerin uyku kalitesi incelendi. Araştırma sonuçlarına göre, gebelik boyunca ortalama PSQI skoru 6,07 (%95 güven aralığı 5,30-6,85) olarak bulunurken, gebelerin %45,7'si (%95 güven aralığı %36,5-%55,2) kötü uyku kalitesi yaşadı. Longitudinal çalışmalar, uyku kalitesinin ikinci trimesterden üçüncü trimestere doğru 1,68 puan (%95 güven aralığı 0,42-2,94) azaldığını gösterdi. Yaşlı örneklemlerde daha yüksek ortalama PSQI skorları ve kötü uyku kalitesi prevalansı rapor edildi. Bu veriler gözlemsel ve derleme niteliğindeki çalışmalara dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, incelenen makalelerde kötü uyku kalitesi yaygınlığının geniş bir değişkenlik göstermesidir.\n\nBenim çıkarımım, gebelik döneminde uyku takibini tek bir geceye indirgememek. Haftalık dinlenme düzeninizi gözlemleyerek rutininizdeki değişimleri fark etme aracı olarak kullanabilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28866020/",
+      "title": "Gebelikte Uyku Kalitesi",
+      "stat": "6,07",
+      "stat_label": "Ortalama PSQI Skoru",
+      "finding": "Gebelikte ortalama PSQI skoru 6,07 olup, katılımcıların %45,7'si kötü uyku kalitesi yaşadı.",
+      "interpretation": "Gebelik sürecinde hafif uyku kalitesi değişimleri beklenebilir ancak aşırı bozulmalar profesyonel değerlendirme gerektirebilir.",
+      "limitation": "Dahil edilen makalelerdeki kötü uyku kalitesi yaygınlık tahminlerinin geniş bir çeşitlilik göstermesi.",
+      "skip": false,
+      "pmid": "28866020",
+      "source_title": "Sleep quality during pregnancy: A meta-analysis.",
+      "year": "2018",
+      "due": "2026-12-04T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
