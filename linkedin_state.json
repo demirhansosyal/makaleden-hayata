@@ -691,6 +691,21 @@
       "due": "2026-12-04T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b10032bf15b5e1147c720d9"
+    },
+    {
+      "text": "Tabağımızdaki besin bileşenlerinin uzun vadeli sağlık göstergeleriyle bağını incelerken, metabolik belirteçlerin rolü sıkça merak edilir. PREDIMED çalışması kapsamında, başlangıç plazma seramid konsantrasyonları ve kardiyovasküler hastalık riski değerlendirildi.\n\nAraştırma popülasyonu, 7,4 yıla kadar takip edilen ve ek sızma zeytinyağı, ceviz veya kontrol diyeti olmak üzere farklı kollara randomize edilen 980 katılımcıyı içerdi. Bulgulara göre, en uç çeyrekler kıyaslandığında ceramid skoru ile kardiyovasküler hastalık riski arasında 2,18 kat daha yüksek risk saptandı (tehlike oranı [HR], 2,18; %95 güven aralığı, 1,36-3,49; P eğilimi <0,001). Tehlike oranı (HR), zaman içindeki bağıl olay gerçekleşme hızını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler randomize kontrollü çalışmalara dayanır ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, plazma seramid konsantrasyonlarındaki değişimlerin takip süresinin ilk yılında gruplar arasında anlamlı farklılık göstermemesidir.\n\nBenim çıkarımım, beslenmeyi tek bir öğeye indirgememek. Öğünlerinizde zeytinyağı gibi kaliteli yağ kaynaklarına yer vererek tabağınızı çeşitlendirebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28280233/",
+      "title": "Plazma Seramidleri ve Kardiyovasküler Risk İlişkisi",
+      "stat": "2,18 HR",
+      "stat_label": "Ceramid skoru en uç çeyrekler arası kardiyovasküler hastalık tehlike oranı",
+      "finding": "PREDIMED çalışmasında ceramid skoru en uç çeyrekler arası kardiyovasküler hastalık tehlike oranı (HR) 2,18 (%95 CI 1,36-3,49, P <0,001) olarak bulundu.",
+      "interpretation": "Akdeniz tipi diyet müdahalesi, yüksek plazma seramid düzeylerinin olası olumsuz etkilerini dengelemeye yardımcı olabilir.",
+      "limitation": "Plazma seramid konsantrasyon değişimlerinin ilk yılda gruplar arasında anlamlı farklılık göstermemesi çalışmanın bir kısıtlılığıdır.",
+      "skip": false,
+      "pmid": "28280233",
+      "source_title": "Plasma Ceramides, Mediterranean Diet, and Incident Cardiovascular Disease in the PREDIMED Trial (Prevención con Dieta Mediterránea).",
+      "year": "2017",
+      "due": "2026-12-04T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
