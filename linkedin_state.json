@@ -707,6 +707,21 @@
       "due": "2026-12-04T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b10038ee555b876c8cb8f53"
+    },
+    {
+      "text": "Fazla kilolu ve obez bireylerde fiziksel aktiviteyi ve sağlıklı beslenmeyi destekleyen müdahalelerin başarısını inceleyen randomize kontrollü çalışmaları kapsayan bir sistematik derleme ve meta-regresyon analizi, en az 12 hafta süreli 48 çalışmayı inceleyerek davranış değiştirme tekniklerinin (BCT) etkilerini değerlendirdi. Araştırmada standartlaştırılmış etki büyüklüğü, kısa vadede (6 ay ve altı) 0,37 (%95 güven aralığı 0,26-0,48) ve uzun vadede (12 ay ve üzeri) 0,24 (%95 güven aralığı 0,15-0,33) olarak bulundu. Etki büyüklüğü, müdahale grubunun kontrol grubuna kıyasla ortalama farkının standart sapmaya bölünmesiyle elde edilen istatistiksel bir ölçüdür; mutlak oran veya olasılık değildir. Bu veriler randomize kontrollü çalışmalara dayanır ve sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen kısa vadeli raporlar arasında heterojenlik indeksinin yüksek olmasıdır.\n\nBenim çıkarımım, hedef belirleme ve öz izlem yöntemlerini danışan takip süreçlerinde tek seferlik bir adım olarak bırakmamak. Haftalık süreçte kendi hedeflerinizi yazarak ilerlemenizi somut bir şekilde takip edebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28351367/",
+      "title": "Davranış Değiştirme Teknikleri ve Sağlıklı Yaşam",
+      "stat": "0,24",
+      "stat_label": "Uzun vadeli etki büyüklüğü (95% CI 0,15-0,33)",
+      "finding": "En az 12 hafta süreli RCT'leri içeren 32 uzun vadeli raporda genel etki büyüklüğü 0,24 (%95 GA 0,15-0,33) olarak saptandı.",
+      "interpretation": "Hedef belirleme ve öz izleme tekniklerinin kullanımı davranış değişimini destekleyebilir.",
+      "limitation": "Kısa vadeli raporlar arasında heterojenlik indeksinin yüksek olması.",
+      "skip": false,
+      "pmid": "28351367",
+      "source_title": "Effective behaviour change techniques for physical activity and healthy eating in overweight and obese adults; systematic review and meta-regression analyses.",
+      "year": "2017",
+      "due": "2026-12-05T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
