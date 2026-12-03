@@ -723,6 +723,21 @@
       "due": "2026-12-05T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b10bc390d55688b379eb0ae"
+    },
+    {
+      "text": "Uyku süresi ve kalitesi ile metabolik göstergeler arasındaki bağ, özellikle tip 2 diyabet yönetiminde kritik bir araştırma alanıdır.\n\nDokuz elektronik veritabanında gerçekleştirilen sistematik derleme ve meta-analiz çalışmasında, tip 2 diyabet hastalarında uyku alışkanlıkları incelendi. Araştırmada normal uyku düzenine kıyasla kısa uyku süresi için ağırlıklı ortalama fark (AOF) 0,23 (%95 güven aralığı 0,10-0,36), uzun uyku süresi için ise AOF 0,13 (%95 güven aralığı 0,02-0,25) olarak hemoglobin A1c artışı ile ilişkilendirildi; benzer şekilde kötü uyku kalitesi için AOF 0,35 (%95 güven aralığı 0,12-0,58) bulundu. Ağırlıklı ortalama fark, gruplar arasındaki ortalama değer farkını birim bazında kıyaslayan bir istatistiksel metrik olup, mutlak olasılık veya risk değildir. Bu veriler epidemiyolojik çalışmalara dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, incelenen çalışmaların Ağustos 2015'e kadar olan verilerle sınırlı olmasıdır.\n\nBenim çıkarımım, uyku düzenini yalnızca bir dinlenme unsuru olarak görmemek. Haftalık uyku saatlerinizi kaydederek rutininizdeki dalgalanmaları fark etme aracı olarak kullanabilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26944909/",
+      "title": "Tip 2 Diyabette Uyku ve Glisemik Kontrol",
+      "stat": "%0,35 AOF",
+      "stat_label": "Kötü Uyku Kalitesi ve HbA1c Artışı (Ağırlıklı Ortalama Fark)",
+      "finding": "Kötü uyku kalitesi hemoglobin A1c artışı ile ilişkilendirildi (AOF: 0,35 [0,12-0,58]).",
+      "interpretation": "Bu veriler gözlemsel çalışmalara dayanır, nedensellik kanıtlamaz ve atletik performansa uyarlanamaz.",
+      "limitation": "Çalışmanın bir kısıtlılığı, literatür taramasının Ağustos 2015'e kadar olan verilerle sınırlı olmasıdır.",
+      "skip": false,
+      "pmid": "26944909",
+      "source_title": "The impact of sleep amount and sleep quality on glycemic control in type 2 diabetes: A systematic review and meta-analysis.",
+      "year": "2017",
+      "due": "2026-12-05T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
