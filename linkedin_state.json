@@ -739,6 +739,21 @@
       "due": "2026-12-05T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b10bc4c0d55688b379eb5fd"
+    },
+    {
+      "text": "Kalp sağlığını korumada beslenme tercihlerini konuşurken genellikle tek bir besin öğesine odaklanıyoruz; peki bu kalıpların uzun vadeli sağlık sonuçlarıyla bağını ne kadar inceliyoruz?\n\nGözlemsal çalışmaları içeren bir sistematik derleme ve meta-analiz, Akdeniz diyeti uyumu ile kardiyovasküler hastalık insidansı ve mortalitesi arasındaki ilişkiyi inceledi (29 makale).\n\nBulgulara göre, diyet uyum puanının en yüksek kategorisinde yer alan bireylerde, en düşük kategorideki bireylere kıyasla kardiyovasküler hastalık riski için göreli risk (RR) 0,81 (%95 güven aralığı 0,74-0,88) olarak bulundu. Göreli risk, iki grup arasındaki olay görülme hızını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel çalışmalara dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların gözlemsel tasarım niteliği taşımasıdır.\n\nBenim çıkarımım, beslenmeyi tek bir öğeye indirgememek. Tabağınızda zeytinyağı, sebze, meyve ve baklagillere yer vererek kalıbı bütününde zenginleştirebilirsiniz.\n\n#Beslenme #KalpSağlığı #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/29177567/",
+      "title": "Akdeniz Diyeti ve Kalp Sağlığı",
+      "stat": "RR 0,81",
+      "stat_label": "En yüksek vs. en düşük uyum kategorisi, CVD (95% CI 0,74-0,88)",
+      "finding": "29 gözlemsel çalışmayı kapsayan meta-analize göre Akdeniz diyeti skoru en yüksek olan grupta CVD riski RR 0,81 (%95 GA 0,74-0,88) olarak saptandı.",
+      "interpretation": "Akdeniz diyeti örüntüsü, gözlemsel verilere dayanarak kardiyovasküler hastalık riskinde azalma ile ilişkilendirilmiştir.",
+      "limitation": "Çalışmanın verileri gözlemsel kohort çalışmalarına dayanmaktadır.",
+      "skip": false,
+      "pmid": "29177567",
+      "source_title": "Mediterranean diet and cardiovascular disease: a systematic review and meta-analysis of observational studies.",
+      "year": "2019",
+      "due": "2026-12-06T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
