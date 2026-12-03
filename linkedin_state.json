@@ -755,6 +755,21 @@
       "due": "2026-12-06T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b118d56fae4f09c913cf635"
+    },
+    {
+      "text": "Fiziksel aktivitenin uzun vadeli sağlık göstergeleriyle bağını incelerken genellikle kategorik ölçütlere odaklanıyoruz; peki bu ilişkinin doz-yanıt eğrisini ne kadar net görebiliyoruz?\n\nOcak 1981 ile Mart 2014 arasında yayımlanan çalışmaları içeren bir sistematik derleme ve meta-analiz, 3.439.874 katılımcıyı ve ortalama 12,3 yıllık takip süresini inceleyerek fiziksel aktivite ile kardiyovasküler hastalıklar ve tip 2 diyabet arasındaki ilişkileri değerlendirdi (36 çalışma, 179.393 olay). Bulgulara göre, inaktif durumdan haftada 150 dakikalık önerilen orta şiddetli aerobik aktivite düzeyine geçiş, vücut ağırlığı ayarlandıktan sonra kardiyovasküler hastalık insidansı için göreli risk (RR) 0,83 (%95 güven aralığı 0,77-0,89) ile ilişkilendirildi. Göreli risk, iki grup arasındaki olay görülme hızını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel çalışmalara dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, ilişkilerin önceden çoğunlukla kategorik ölçütlerle tahmin edilmiş olmasıdır.\n\nBenim çıkarımım, hareketliliği tek bir antrenmana indirgememek. Haftalık rutininize kısa yürüyüşler ekleyerek fiziksel aktivite düzeyinizi kademeli olarak artırabilirsiniz.\n\n#SporBilimi #AktifYaşam #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/27628572/",
+      "title": "Fiziksel Aktivite ve Sağlık İlişkisi",
+      "stat": "RR 0,83",
+      "stat_label": "KVH İnsidansı (%95 GA 0,77-0,89)",
+      "finding": "Haftada 150 dakika orta şiddetli aktiviteye geçiş, KVH insidansında RR 0,83 (%95 GA 0,77-0,89) ile ilişkili bulundu (36 çalışma, ortalama 12,3 yıl).",
+      "interpretation": "Bu veriler gözlemsel çalışmalara dayanır; yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "İlişkilerin önceden çoğunlukla kategorik ölçütlerle tahmin edilmiş olması çalışmanın kısıtlılıkları arasındadır.",
+      "skip": false,
+      "pmid": "27628572",
+      "source_title": "Quantifying the Association Between Physical Activity and Cardiovascular Disease and Diabetes: A Systematic Review and Meta-Analysis.",
+      "year": "2016",
+      "due": "2026-12-06T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
