@@ -787,6 +787,21 @@
       "due": "2026-12-07T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b132faf8375ebce2d85acbc"
+    },
+    {
+      "text": "Kronik ağrı yönetiminde egzersizin rolünü incelerken, genellikle dinlenme önerilerinin ötesine geçmenin etkileri merak edilir; peki bu süreçte farklı antrenman programları nasıl bir tablo sunuyor?\n\nRandomize kontrollü çalışmaları inceleyen sistematik bir derleme, yetişkinlerde kronik ağrıya yönelik fiziksel aktivite ve egzersiz programlarını değerlendirerek 21 derleme kapsamındaki 381 çalışmayı ve 37.143 katılımcıyı analiz etti. Araştırma sonuçlarına göre, egzersiz grubundaki çekilme veya bırakma riski 1000 katılımcıda 82,8 iken, minimal müdahale veya egzersiz dışı grupta 1000 katılımcıda 81 olarak saptandı ve gruplar arasındaki bu fark istatistiksel olarak anlamlı bulunmadı. Bu veriler randomize kontrollü çalışmalara dayanır; ancak kanıt kalitesinin düşük olması ve sonuçların tutarsızlığı nedeniyle dikkatle yorumlanmalıdır ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, dahil edilen çalışmaların çoğunda toplam katılımcı sayısının 50'den az olması ve takip sürelerinin sınırlı kalmasıdır.\n\nBenim çıkarımım, hareketliliği tek bir güne indirgememek. Haftalık rutininize esneklik veya hafif dayanıklılık içeren kısa seanslar ekleyerek aktivite çeşitliliğini destekleyebilirsiniz.\n\n#SporBilimi #AktifYaşam #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28436583/",
+      "title": "Kronik Ağrı Yönetiminde Egzersiz ve Fiziksel Aktivite",
+      "stat": "82,8 / 1000",
+      "stat_label": "egzersiz grubunda çekilme/bırakma riski (kontrol grubunda 81 / 1000)",
+      "finding": "Egzersiz grubundaki bırakma riski 1000'de 82,8 iken kontrol grubunda 1000'de 81'di ve fark anlamlı değildi.",
+      "interpretation": "Bu bulgular dikkatle yorumlanmalıdır; düşük kanıt kalitesi nedeniyle doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "Dahil edilen çalışmaların çoğunda toplam katılımcı sayısının 50'den az olması ve takip sürelerinin sınırlı kalmasıdır.",
+      "skip": false,
+      "pmid": "28436583",
+      "source_title": "Physical activity and exercise for chronic pain in adults: an overview of Cochrane Reviews.",
+      "year": "2017",
+      "due": "2026-12-07T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
