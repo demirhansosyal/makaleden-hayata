@@ -771,6 +771,21 @@
       "due": "2026-12-06T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b118e22f87dc2c470f5c6a8"
+    },
+    {
+      "text": "Sebze ve meyve tüketiminin uzun vadeli sağlık göstergeleriyle bağını incelerken genellikle tek bir besine odaklanıyoruz; peki bu kalıbın optimal düzeyini ne kadar net biliyoruz?\n\nProspektif iki kohort çalışması ve 24 prospektif kohort çalışmasını içeren bir doz-yanıt meta-analizi, kardiyovasküler hastalık, kanser ve solunum yolu hastalıklarından arınmış 66.719 kadın ile 42.016 erkeği inceleyerek meyve ve sebze tüketimi ile mortalite ilişkisini değerlendirdi (toplam 33.898 ölüm). Bulgulara göre, günde 2 porsiyon referans alım düzeyine kıyasla günlük 5 porsiyon meyve ve sebze tüketimi toplam mortalite için tehlike oranı (HR) 0,87 (%95 güven aralığı, 0,85-0,90) ile ilişkilendirildi; risk azalması günde yaklaşık 5 porsiyonda plato çizdi. Tehlike oranı (HR), zaman içindeki bağıl olay gerçekleşme hızını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, diyet değerlendirmesinin besin tüketim sıklığı anketlerine dayanmasıdır.\n\nBenim çıkarımım, tabağınızı tek tip sebzelere indirgememek. Patates veya meyve suyu dışındaki sebze ve meyve çeşitlerine öğünlerinizde yer vererek rutininizi zenginleştirebilirsiniz.\n\n#Beslenme #SağlıklıYaşam #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/33641343/",
+      "title": "Meyve, Sebze Tüketimi ve Mortalite",
+      "stat": "HR 0,87",
+      "stat_label": "Toplam mortalite (5 porsiyon/gün vs 2 porsiyon/gün)",
+      "finding": "Günde 5 porsiyon meyve ve sebze tüketimi, günlük 2 porsiyon referans düzeyine kıyasla toplam mortalite için tehlike oranı (HR) 0,87 ile ilişkilendirilmiştir.",
+      "interpretation": "Meyve ve sebze alımının artırılması, mortalite riskinde gözlenen azalma ile ilişkilendirilebilir ancak bulgular gözlemseldir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, diyet değerlendirmesinin besin tüketim sıklığı anketlerine dayanmasıdır.",
+      "skip": false,
+      "pmid": "33641343",
+      "source_title": "Fruit and Vegetable Intake and Mortality: Results From 2 Prospective Cohort Studies of US Men and Women and a Meta-Analysis of 26 Cohort Studies.",
+      "year": "2021",
+      "due": "2026-12-07T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
