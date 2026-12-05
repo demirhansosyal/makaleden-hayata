@@ -819,6 +819,21 @@
       "due": "2026-12-08T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b13ee5287057e4ad9ca3988"
+    },
+    {
+      "text": "Fazla kilolu ve obez yetişkinlerde yaşam tarzı değişikliklerinin uzun vadeli etkileri sıklıkla merak edilir; peki bu süreçte yoğun müdahaleler vücut ağırlığını ve kardiyovasküler risk belirteçlerini nasıl etkiliyor?\n\n55-75 yaş aralığında, metabolik sendromu bulunan 626 fazla kilolu veya obez yetişkinin katıldığı randomize kontrollü bir çalışmada; enerji kısıtlı Akdeniz diyeti, fiziksel aktivite teşviki ve davranışsal destekten oluşan yoğun bir yaşam tarzı müdahalesi (müdahale grubu) ile kontrol grubu karşılaştırıldı.\n\nAraştırma sonuçlarına göre, 12 aylık takip süresinin ardından müdahale grubundaki katılımcılar ortalama 3,2 kg kaybederken, kontrol grubunda bu miktar 0,7 kg olarak saptandı ve iki grup arasındaki ortalama fark -2,5 kg (%95 güven aralığı -3,1 ila -1,9; P < 0,001) oldu. Bu veriler randomize kontrollü çalışmalara dayanır ve sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, uzun vadeli kardiyovasküler olaylar üzerindeki etkinin doğrudan bilinmemesidir.\n\nBenim çıkarımım, beslenmeyi ve hareketliliği tek seferlik bir karara indirgememek. Haftalık rutininizde sebze ve kaliteli yağ tüketimini artırarak yaşam tarzı değişimlerini kademeli olarak destekleyebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30389673/",
+      "title": "Yaşam Tarzı Müdahalesi ve Kilo Değişimi",
+      "stat": "-2,5 kg",
+      "stat_label": "12 ay sonunda ortalama ağırlık farkı",
+      "finding": "Müdahale grubunda 12 ay sonunda ortalama 3,2 kg, kontrol grubunda ise 0,7 kg kilo kaybı görüldü (ortalama fark -2,5 kg, P < 0,001).",
+      "interpretation": "Yoğun yaşam tarzı müdahaleleri, uygun bireylerde adipoziteyi azaltmada ve metabolik belirteçleri iyileştirmede etkili bir araç olabilir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, intentional kilo kaybının uzun vadeli kardiyovasküler olaylar üzerindeki etkisinin henüz bilinmemesidir.",
+      "skip": false,
+      "pmid": "30389673",
+      "source_title": "Effect of a Lifestyle Intervention Program With Energy-Restricted Mediterranean Diet and Exercise on Weight Loss and Cardiovascular Risk Factors: One-Year Results of the PREDIMED-Plus Trial.",
+      "year": "2019",
+      "due": "2026-12-08T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
