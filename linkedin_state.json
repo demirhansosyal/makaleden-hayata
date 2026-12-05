@@ -803,6 +803,21 @@
       "due": "2026-12-07T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b132fe8e6d8f4e4b9afaa5d"
+    },
+    {
+      "text": "Uyku süresi ve bilişsel işlevler arasındaki bağ, özellikle yaşlanma sürecinde sıkça merak edilir; peki bu ilişkinin detayları günlük rutinimizi nasıl etkiliyor?\n\nToplam 35 bağımsız örneklem ve 97.264 katılımcıyı içeren 11 kesitsel ve 7 prospektif kohort çalışmasını inceleyen bir sistematik derleme ve meta-analiz, yaşlı yetişkinlerde öz bildirime dayalı uyku sürelerini değerlendirdi. Araştırma sonuçlarına göre, öz bildirime dayalı kısa ve uzun uyku süreleri, zayıf bilişsel işlev olasılığını sırasıyla 1,40 kat (%95 güven aralığı 1,27-1,56) ve 1,58 kat (%95 güven aralığı 1,43-1.74) artırdı. Kesitsel çalışmalar aşırı uyku sürelerinin çoklu alan performansı ve yürütücü işlevlerle ilişkili olduğunu gösterirken, prospektif kohort çalışmalar bu etkinin uzun vadeli yansımasını ortaya koydu. Odds oranı (OR), iki grup arasındaki olay görülme şansını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, uyku sürelerinin öz bildirime dayalı yöntemlerle değerlendirilmesidir.\n\nBenim çıkarımım, uyku düzenini tek bir geceye veya rastgele saatlere indirgememek. Haftalık uyku saatlerinizi kaydederek rutininizdeki dalgalanmaları fark etme aracı olarak kullanabilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26847980/",
+      "title": "Uyku Süresi ve Yaşlılarda Bilişsel İşlevler",
+      "stat": "1,40 kat",
+      "stat_label": "Kısa uyku süresinde zayıf bilişsel işlev olasılığı artışı",
+      "finding": "Kısa ve uzun uyku süreleri zayıf bilişsel işlev olasılığını sırasıyla 1,40 ve 1,58 kat artırdı.",
+      "interpretation": "Uyku düzenindeki aşırılıklar bilişsel yaşlanma risk faktörleri arasında değerlendirilebilir.",
+      "limitation": "İncelenen çalışmalarda uyku sürelerinin öz bildirime dayalı yöntemlerle ölçülmesi.",
+      "skip": false,
+      "pmid": "26847980",
+      "source_title": "Self-reported sleep duration and cognitive performance in older adults: a systematic review and meta-analysis.",
+      "year": "2016",
+      "due": "2026-12-08T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
