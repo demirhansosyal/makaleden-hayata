@@ -835,6 +835,21 @@
       "due": "2026-12-08T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b147da06f7991d6c5e29bf4"
+    },
+    {
+      "text": "Antrenman yükü ve kas gelişimi ilişkisini incelerken genellikle tek bir doğruya odaklanıyoruz; peki bu yük aralığının sınırlarını ne kadar esnetebiliriz?\n\nBilinen tıbbi durumu veya antrenman kapasitesini engelleyen sakatlığı olmayan katılımcıların dahil edildiği ve en az 6 hafta süren 21 deneysel çalışmayı inceleyen bir sistematik derleme ve meta-analiz, düşük ve yüksek yükte direnç antrenmanlarını karşılaştırdı. Tüm setlerin tükenişe kadar yapıldığı çalışmalarda, 1 tekrar maksimum (1RM) kuvvet kazanımları yüksek yük lehine anlamlı derecede daha yüksek bulunurken, kas hipertrofisi ölçümlerindeki değişimler koşullar arasında benzer saptandı.\n\nBu veriler randomize kontrollü çalışmalara dayanır; bulgular maksimum kuvvetin ağır yüklerle elde edildiğini, kas hipertrofisinin ise geniş bir yük aralığında eşit düzeyde sağlanabileceğini gösterir ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların farklı antrenman geçmişine sahip katılımcıları içermesidir.\n\nBenim çıkarımım, antrenmanları yalnızca yüksek ağırlıklara indirgememek. Farklı tekrar ve yük aralıklarını bir arada kullanarak programınızı çeşitlendirebilirsiniz.\n\n#SporBilimi #DirençAntrenmanı #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28834797/\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28834797/",
+      "title": "Düşük ve Yüksek Yükte Direnç Antrenmanı",
+      "stat": "21",
+      "stat_label": "deneysel çalışma",
+      "finding": "En az 6 hafta süren çalışmalarda 1RM kuvvet kazanımları yüksek yük lehine anlamlı derecede yüksek bulunurken, hipertrofi benzerdi.",
+      "interpretation": "Maksimum kuvvet ağır yükler gerektirirken, kas büyümesi geniş bir yük aralığında elde edilebilir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların farklı antrenman geçmişine sahip katılımcıları içermesidir.",
+      "skip": false,
+      "pmid": "28834797",
+      "source_title": "Strength and Hypertrophy Adaptations Between Low- vs. High-Load Resistance Training: A Systematic Review and Meta-analysis.",
+      "year": "2017",
+      "due": "2026-12-09T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
