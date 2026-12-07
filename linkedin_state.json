@@ -867,6 +867,21 @@
       "due": "2026-12-09T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b15ce5547f48793951e2d61"
+    },
+    {
+      "text": "Kronik inflamatuar bağırsak hastalıklarında diyet yaklaşımlarını incelerken genellikle tek tip bir kısıtlamaya odaklanıyoruz; peki bu kalıpların klinik etkilerini ne kadar net karşılaştırabiliyoruz?\n\nHafif ila orta şiddette belirtileri olan Crohn hastalığı tanısı almış yetişkin hastaları kapsayan ve katılımcıların rastgele atandığı randomize kontrollü bir çalışmada; Özgül Karbonhidrat Diyeti (SCD) ile Akdeniz diyeti (MD) 12 hafta boyunca karşılaştırıldı ve ilk 6 hafta katılımcılara hazırlanan öğünler sunuldu.\n\nAraştırma sonuçlarına göre, 6. haftada semptomatik remisyon elde eden katılımcıların yüzdesi SCD grubunda %46,5 iken, MD grubunda %43,5 olarak saptandı ve iki grup arasında istatistiksel olarak anlamlı bir üstünlük bulunmadı (P = 0,77). Bu veriler randomize kontrollü çalışmalara dayanır; ancak sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, müdahalenin takip süresinin sınırlı kalmasıdır.\n\nBenim çıkarımım, beslenme planını tek tip katı kurallara indirgememek. Sürdürülebilirliği yüksek ve lif açısından zengin alternatifleri tercih ederek rutininizi esnetebilirsiniz.\n\n#Beslenme #KlinikBeslenme #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/34052278/\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/34052278/",
+      "title": "Crohn Hastalığında Diyet Karşılaştırması",
+      "stat": "%46,5 vs %43,5",
+      "stat_label": "Semptomatik Remisyon Oranı (SCD vs MD, 6. Hafta)",
+      "finding": "6. haftada semptomatik remisyon oranı SCD grubunda %46,5, MD grubunda %43,5 idi (P = 0,77).",
+      "interpretation": "Diyet yaklaşımları arasında semptomatik iyileşme açısından anlamlı bir fark gözlenmedi.",
+      "limitation": "Çalışmanın takip süresinin sınırlı kalması bir kısıtlılıktır.",
+      "skip": false,
+      "pmid": "34052278",
+      "source_title": "A Randomized Trial Comparing the Specific Carbohydrate Diet to a Mediterranean Diet in Adults With Crohn's Disease.",
+      "year": "2021",
+      "due": "2026-12-10T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
