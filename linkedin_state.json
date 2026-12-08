@@ -915,6 +915,21 @@
       "due": "2026-12-11T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b1807030e7fb9834d41bc22"
+    },
+    {
+      "text": "Diyabet yönetiminde lif tüketiminin rolünü incelerken, genellikle tek tip besin kısıtlamalarına odaklanıyoruz; peki lif miktarını artırmanın metabolik belirteçler üzerindeki etkilerini ne kadar net gözlemleyebiliyoruz?\n\nTip 1 veya tip 2 diyabetli yetişkinleri ortalama 8,8 yıl takip eden 2 çok uluslu kohort çalışmasını ve prediabetes ile tip 1 veya tip 2 diyabetli yetişkinleri kapsayan 42 kontrollü deneyi inceleyen bir sistematik derleme ve meta-analiz, yüksek lifli diyetlerin etkilerini değerlendirdi. Araştırma sonuçlarına göre, günlük 35 g diyet lifi alımı ortalama 19 g alımla karşılaştırıldığında, prospektif kohort verileri çalışma süresince 1.000 katılımcıda 14 daha az ölüm ile mutlak bir azalma gösterdi (%95 güven aralığı 4-19). Bu veriler prospektif kohort çalışmalarına ve randomize kontrollü çalışmalara dayanır; ancak tüm deneme analizlerinin yüksek heterojenlik içermesi nedeniyle dikkatle yorumlanmalıdır ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, non-Avrupa ülkelerinde prospektif kohort verilerinin eksik olmasıdır.\n\nBenim çıkarımım, lif tüketimini tek bir besine indirgememek. Haftalık rutininizde tam tahıllar ve sebze çeşitliliğini artırarak lif alımınızı kademeli olarak destekleyebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/32142510/",
+      "title": "Diyabet Yönetiminde Lif Tüketimi ve Metabolik Etkiler",
+      "stat": "14 daha az ölüm",
+      "stat_label": "1.000 katılımcıda 19 g'a karşı 35 g günlük lif alımında mutlak azalma",
+      "finding": "Günlük 35 g diyet lifi alımı, ortalama 19 g alımla kıyaslandığında 1.000 katılımcıda 14 daha az ölüm (95% CI 4-19) ile mutlak bir azalma gösterdi.",
+      "interpretation": "Diyabet yönetiminde lif alımını artırmak, metabolik belirteçleri ve premature mortalite riskini iyileştirebilir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, non-Avrupa ülkelerinde prospektif kohort verilerinin bulunmamasıdır.",
+      "skip": false,
+      "pmid": "32142510",
+      "source_title": "Dietary fibre and whole grains in diabetes management: Systematic review and meta-analyses.",
+      "year": "2020",
+      "due": "2026-12-11T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
