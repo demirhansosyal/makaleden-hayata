@@ -899,6 +899,21 @@
       "due": "2026-12-10T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b1806b637d5e8c5125d6550"
+    },
+    {
+      "text": "Uyku bozuklukları yaşlı yetişkinlerde sık görülür ve müdahale seçenekleri genellikle sınırlıdır; peki bu süreçte zihin-beden pratikleri uyku kalitesini nasıl etkiliyor?\n\nOrta düzeyde uyku bozukluğu olan yaşlı yetişkinleri (ortalama yaş 66,3) kapsayan randomize kontrollü bir çalışmada, standardize farkındalık temelli farkındalık meditasyonu (MAPs) ile uyku hijyeni eğitimi (SHE) karşılaştırıldı (6 hafta, haftada 2 saat).\n\nAraştırma sonuçlarına göre, Pittsburgh Uyku Kalitesi İndeksi (PSQI) ortalamaları MAPs grubunda başlangıçta 10,2 iken müdahale sonrasında 7,4’e geriledi; SHE grubunda ise başlangıçta 10,2 iken müdahale sonrasında 9,1 olarak saptandı. Gruplar arasındaki ortalama fark 1,8 (%95 güven aralığı, 0,6-2,9) ve etki büyüklüğü 0,89 oldu. Etki büyüklüğü, gruplar arasındaki farkın ortak standart sapmaya bölünmesiyle elde edilen standartlaştırılmış bir ölçüttür; asla yüzde ifade etmez. Bu veriler randomize kontrollü çalışmalara dayanır ve sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, takip süresinin müdahale sonrasıyla sınırlı kalmasıdır.\n\nBenim çıkarımım, uyku kalitesini yalnızca çevresel faktörlere indirgememek. Günün belirli bir bölümünde kısa zihinsel odaklanma seanslarına yer vererek rutininizi zenginleştirebilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/25686304/",
+      "title": "Yaşlı Yetişkinlerde Farkındalık ve Uyku Kalitesi",
+      "stat": "1,8",
+      "stat_label": "PSQI İki Grup Arası Ortalama Fark",
+      "finding": "MAPs grubu PSQI ortalamaları başlangıçta 10,2'den 7,4'e, SHE grubu ise 10,2'den 9,1'e değişti; fark 1,8 (%95 GA 0,6-2,9) oldu.",
+      "interpretation": "Farkındalık temelli pratikler, kısa vadede uyku kalitesini destekleyen erişilebilir bir alternatif sunabilir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, takip süresinin müdahale sonrasıyla sınırlı kalmasıdır.",
+      "skip": false,
+      "pmid": "25686304",
+      "source_title": "Mindfulness meditation and improvement in sleep quality and daytime impairment among older adults with sleep disturbances: a randomized clinical trial.",
+      "year": "2015",
+      "due": "2026-12-11T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
