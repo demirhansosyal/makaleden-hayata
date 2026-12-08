@@ -883,6 +883,21 @@
       "due": "2026-12-10T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b169e2956674f72f924e66d"
+    },
+    {
+      "text": "Sağlıklı yaşlı bireylerde direnç antrenmanlarının kas kuvveti ve yapısı üzerindeki doz-yanıt ilişkilerini inceleyen randomize kontrollü çalışmaların yer aldığı bir sistematik derleme ve meta-analiz, ortalama yaşları 65 ve üzeri olan katılımcıları inceleyerek antrenman değişkenlerinin etkilerini değerlendirdi (25 çalışma). Araştırma sonuçlarına göre, direnç antrenmanı kas kuvvetini önemli ölçüde artırırken ortalama standartlaştırılmış ortalama fark (SMDb) 1,57 olarak saptandı; bu istatistiksel ölçüt, iki grup arasındaki ortalama farkın grupların ortak standart sapmasına bölünmesiyle elde edilen standartlaştırılmış bir etkidir ve yüzde ifade etmez. Bu veriler randomize kontrollü çalışmalara dayanır; ancak zayıf genel metodolojik çalışma kalitesi ve yüksek heterojenlik nedeniyle dikkatle yorumlanmalıdır ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, kas morfolojisi için yalnızca dokuz çalışma bulunması ve bulguların ön nitelikte olmasıdır.\n\nBenim çıkarımım, direnç antrenmanlarını yalnızca tek bir yoğunluğa indirgememek. Haftalık rutininize farklı set ve tekrar aralıklarını kademeli olarak dahil ederek egzersiz çeşitliliğini destekleyebilirsiniz.\n\n#SporBilimi #DirençAntrenmanı #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26420238/",
+      "title": "Yaşlılarda Direnç Antrenmanı ve Kas Kuvveti",
+      "stat": "SMDb = 1,57",
+      "stat_label": "Kuvvet artışı (ortalama SMDb, 25 çalışma)",
+      "finding": "Sağlıklı yaşlı yetişkinlerde (yaş ortalaması >=65) direnç antrenmanı kas kuvvetini artırdı (ortalama SMDb = 1,57; 25 çalışma).",
+      "interpretation": "Bu veriler randomize kontrollü çalışmalara dayanır ve sonuçlar doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "Zayıf genel metodolojik çalışma kalitesi ve yüksek heterojenlik (I2 = %80) nedeniyle dikkatle yorumlanmalıdır.",
+      "skip": false,
+      "pmid": "26420238",
+      "source_title": "Dose-Response Relationships of Resistance Training in Healthy Old Adults: A Systematic Review and Meta-Analysis.",
+      "year": "2015",
+      "due": "2026-12-10T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
