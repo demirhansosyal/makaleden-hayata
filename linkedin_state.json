@@ -931,6 +931,21 @@
       "due": "2026-12-11T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b18992e545de43913960f41"
+    },
+    {
+      "text": "Majör depresif bozukluğu olan bireylerde fiziksel aktivite ve sedanter yaşam alışkanlıkları sıklıkla merak edilir; peki bu süreçte günlük hareket düzeyleri ve hareketsizlik süreleri nasıl şekilleniyor?\n\nYirmi dört çalışmayı (2901 katılımcı, %78,4 kadın, ortalama yaş 54) inceleyen bir sistematik derleme ve meta-analiz, majör depresif bozukluğu olan yetişkinlerde fiziksel aktivite ve sedanter davranış düzeylerini değerlendirdi.\n\nAraştırma sonuçlarına göre, majör depresif bozukluğu olan bireyler uyanık oldukları günün 8,5 saatini (güven aralığı 7,51-9,62) sedanter geçirirken, kontrollerle karşılaştırıldığında önerilen fiziksel aktivite yönergelerine uymama olasılıkları daha yüksekti (OR = 1,50, %95 güven aralığı 1,10-2,10). Odds oranı (OR), iki grup arasındaki olay görülme şansını kıyaslayan bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel çalışmalara ve kontrollü karşılaştırmalara dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çoğu çalışmada heterojenliğin belirgin olmasıdır.\n\nBenim çıkarımım, günlük hareketliliği yalnızca egzersiz saatlerine indirgememek. Gün içindeki kesintisiz oturma sürelerini bölmek için kısa yürüyüş molaları planlayabilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28033521/",
+      "title": "Depresyon ve Fiziksel Aktivite Düzeyleri",
+      "stat": "8,5 saat",
+      "stat_label": "Waking day spent sedentary in adults with major depressive disorder",
+      "finding": "Majör depresif bozukluğu olan yetişkinler günün 8,5 saatini sedanter geçirirken, yönergelere uymama olasılıkları daha yüksekti (OR = 1,50).",
+      "interpretation": "Bu bulgular, majör depresif bozukluğu olan bireylerde hareketsizlik sürelerinin yüksek olduğunu göstermektedir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, analiz edilen çoğu çalışmada heterojenliğin belirgin olmasıdır.",
+      "skip": false,
+      "pmid": "28033521",
+      "source_title": "Physical activity and sedentary behavior in people with major depressive disorder: A systematic review and meta-analysis.",
+      "year": "2017",
+      "due": "2026-12-12T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
