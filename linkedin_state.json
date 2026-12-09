@@ -947,6 +947,21 @@
       "due": "2026-12-12T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b196fcb5e4dedc718a00904"
+    },
+    {
+      "text": "Genç yetişkinlerde vücut kompozisyonu tartışılırken uyku süresine dair önerileri sıkça duyarız. Peki, yatakta geçirilen toplam süreden bağımsız olarak, uyku kalitesinin metabolik sağlık üzerindeki rolü ne kadar belirleyici?\n\n26.553 katılımcıyı içeren bir meta-analiz, uyku kalitesi ile fazla kilolu veya obez olma durumu arasındaki ilişkiyi inceledi. Araştırma sonuçlarına göre, kötü uyku kalitesine sahip genç bireylerde, uyku süresinden bağımsız olarak, fazla kilolu veya obez olma olasılığı daha yüksek bulundu (Olasılık Oranı [OR] = 1,46; %95 güven aralığı 1,24-1,72). Olasılık oranı (OR), iki grup arasındaki durum görülme şansını kıyaslayan istatistiksel bir orandır; mutlak bir risk veya yüzde değildir.\n\nBu veriler gözlemsel çalışmalardan oluşan bir derlemeye dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın temel bir kısıtlılığı, verilerin büyük ölçüde kesitsel çalışmalardan oluşmasıdır. Bu durum, uyku kalitesi ve vücut ağırlığı arasındaki ilişkinin zamansal yönünü veya kararlılığını netleştirmeyi güçleştirir.\n\nBenim çıkarımım, uyku düzenini sadece bir zaman yönetimi problemi olarak görmemek. Yatmadan önce ekran süresini sınırlamak veya ortamı düzenlemek gibi basit alışkanlıklar, uyku kalitenize olumlu katkı sağlayabilir.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/27417913/",
+      "title": "Uyku Kalitesi ve Vücut Ağırlığı Arasındaki İlişki",
+      "stat": "OR = 1,46",
+      "stat_label": "Kötü uyku kalitesine sahip gençlerde fazla kilolu/obez olma olasılığı",
+      "finding": "26.553 katılımcılı meta-analizde, kötü uyku kalitesinin fazla kilolu/obezite ile ilişkili olduğu (OR = 1,46; %95 GA 1,24-1,72) bulundu.",
+      "interpretation": "Uyku kalitesini sadece süreyle değerlendirmek eksik olabilir; uyku ortamını düzenlemek, metabolik sağlık destek stratejisi olabilir.",
+      "limitation": "Analiz ağırlıklı olarak kesitsel çalışmalardan oluştuğu için nedensellik veya zamansal ilişki kurulamamaktadır.",
+      "skip": false,
+      "pmid": "27417913",
+      "source_title": "Sleep quality and obesity in young subjects: a meta-analysis.",
+      "year": "2016",
+      "due": "2026-12-12T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
