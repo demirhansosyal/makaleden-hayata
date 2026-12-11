@@ -12127,5 +12127,83 @@
     "reposts": 0,
     "replies": 1,
     "thread_count": 3
+  },
+  {
+    "observed_at": "2026-12-11T13:29:04.541198+03:00",
+    "date": "2026-12-11",
+    "post_id": "6b097768776ce21276179803",
+    "due": "2026-11-27T14:00:00.000Z",
+    "age_hours": 332.5,
+    "metrics_updated_at": "2026-12-11T06:38:30.668Z",
+    "impressions": 34,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "thread_count": 3
+  },
+  {
+    "observed_at": "2026-12-11T13:29:04.541198+03:00",
+    "date": "2026-12-11",
+    "post_id": "6b0865fadba28007e9f3af09",
+    "due": "2026-11-27T07:00:00.000Z",
+    "age_hours": 339.5,
+    "metrics_updated_at": "2026-12-11T06:38:30.668Z",
+    "impressions": 30,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "thread_count": 3
+  },
+  {
+    "observed_at": "2026-12-11T13:29:04.541198+03:00",
+    "date": "2026-12-11",
+    "post_id": "6af53bf9bc9f3773a1bd58c8",
+    "due": "2026-11-12T07:00:00.000Z",
+    "age_hours": 699.5,
+    "metrics_updated_at": "2026-12-01T16:36:50.899Z",
+    "impressions": 27,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "thread_count": 3
+  },
+  {
+    "observed_at": "2026-12-11T13:29:04.541198+03:00",
+    "date": "2026-12-11",
+    "post_id": "6af337bfa9f33a390a495f64",
+    "due": "2026-11-10T17:00:00.000Z",
+    "age_hours": 737.5,
+    "metrics_updated_at": "2026-11-29T18:36:30.861Z",
+    "impressions": 37,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "thread_count": 3
+  },
+  {
+    "observed_at": "2026-12-11T13:29:04.541198+03:00",
+    "date": "2026-12-11",
+    "post_id": "6aef410a229bf05daf5a97f4",
+    "due": "2026-11-07T17:00:00.000Z",
+    "age_hours": 809.5,
+    "metrics_updated_at": "2026-11-26T21:36:00.809Z",
+    "impressions": 31,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "thread_count": 3
+  },
+  {
+    "observed_at": "2026-12-11T13:29:04.541198+03:00",
+    "date": "2026-12-11",
+    "post_id": "6aedf21ad7bf6f595dc3e2e1",
+    "due": "2026-11-06T17:00:00.000Z",
+    "age_hours": 833.5,
+    "metrics_updated_at": "2026-11-25T22:35:50.750Z",
+    "impressions": 50,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "thread_count": 3
   }
 ]
