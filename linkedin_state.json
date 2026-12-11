@@ -979,6 +979,21 @@
       "due": "2026-12-13T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b1c414ea005c256b607ba07"
+    },
+    {
+      "text": "Kronik ağrı yönetiminde istirahat önerileri uzun süre ön planda tutulurken, güncel bilimsel veriler hareketin rolünü farklı bir açıdan ele alıyor.\n\nYetişkinlerde kronik ağrı durumlarını inceleyen kapsamlı bir Cochrane sistematik derlemesi ve meta-analizi, egzersiz müdahalelerini hiçbir şey yapmama veya minimal müdahale ile karşılaştırdı (264 çalışma, 19.642 katılımcı). Araştırma sonuçlarına göre, egzersiz grubunda fiziksel fonksiyon anlamlı düzeyde iyileşirken, istatistiksel sonuçlar yalnızca küçük ila orta düzeyde etki boyutları gösterdi. Kanıt kalitesi, katılımcı sayırtlarının çoğunda 50'den az olması ve takip süresinin sınırlı kalması nedeniyle düşük olarak değerlendirildi. Bu veriler randomize kontrollü çalışmalara dayanır; ancak sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, planlanan takibin genellikle üç ila altı aydan öteye çok nadir taşıması ve çalışmaların küçük örneklem içermesidir.\n\nBenim çıkarımım, hareket rutinini tek tip bir yoğunluğa veya ani yüklenmelere indirgememek. Haftalık planınıza esneklik ve denge odaklı kısa seanslar ekleyerek süreci kademeli olarak çeşitlendirebilirsiniz.\n\n#SporBilimi #KlinikBeslenme #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28087891/\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28087891/",
+      "title": "Kronik Ağrıda Egzersiz Yaklaşımı",
+      "stat": "19.642",
+      "stat_label": "Kronik ağrısı olan yetişkin katılımcı sayısı (264 çalışma)",
+      "finding": "Egzersiz ile fiziksel fonksiyonlar anlamlı düzeyde iyileşmiş, ancak bu sonuçlar küçük ila orta düzeyde etki boyutlarında kalmıştır.",
+      "interpretation": "Egzersiz müdahaleleri, kronik ağrı yönetiminde fiziksel fonksiyonları destekleyebilir ancak dikkatle ele alınmalıdır.",
+      "limitation": "Kanıt kalitesinin düşük olması, küçük örneklem sayıları ve takip süresinin genellikle üç ila altı ayla sınırlı kalması.",
+      "skip": false,
+      "pmid": "28087891",
+      "source_title": "Physical activity and exercise for chronic pain in adults: an overview of Cochrane Reviews.",
+      "year": "2017",
+      "due": "2026-12-13T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
