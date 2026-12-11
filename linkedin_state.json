@@ -963,6 +963,21 @@
       "due": "2026-12-12T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b197046a925a3fa9811e588"
+    },
+    {
+      "text": "Akdeniz diyetine uyumun kanser riski üzerindeki rolünü incelerken genellikle tek bir besin öğesine odaklanıyoruz; peki bu beslenme modelinin farklı kanser türleri ve mortalite üzerindeki etkilerini ne kadar geniş bir çerçevede değerlendirebiliyoruz?\n\nGenel popülasyondaki katılımcıları ve kanser kurtulanlarını kapsayan, randomize kontrollü çalışmalar ile gözlemsel kohort çalışmalarını inceleyen güncel bir sistematik derleme ve meta-analiz, Akdeniz diyetine en yüksek uyum ile en düşük uyum arasındaki ilişkileri değerlendirdi (117 çalışma, 3.202.496 katılımcı). Araştırma sonuçlarına göre, Akdeniz diyetine en yüksek uyum, genel popülasyonda kanser mortalitesi ile ters ilişkili bulunurken, kohort çalışmalarında risk oranı (RR) 0,87 olarak saptandı (%95 güven aralığı 0,82, 0,92; 18 çalışma). Risk oranı (RR), iki grup arasındaki olay görülme oranını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler randomize kontrollü çalışmalar ve gözlemsel kohort çalışmalarına dayanır; dolayısıyla gözlemsel verilere dayanan kısımlar yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen karşılaştırmaların çoğunun NutriGrade sistemine göre düşük veya çok düşük kesinlik derecesine sahip olmasıdır.\n\nBenim çıkarımım, beslenme düzenini yalnızca kısıtlayıcı kurallara indirgememek. Taze sebzeler, meyveler ve sağlıklı yağlar açısından zengin alternatifleri rutininize kademeli olarak dahil edebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/32770356/",
+      "title": "Akdeniz Diyeti ve Kanser Riski",
+      "stat": "RR: 0,87",
+      "stat_label": "Kanser mortalitesi, en yüksek vs. en düşük uyum (18 kohort çalışması)",
+      "finding": "Akdeniz diyetine en yüksek uyum, genel popülasyonda kanser mortalitesi riskinde azalma ile ilişkilendirilmiştir (RR: 0,87, %95 CI 0,82, 0,92).",
+      "interpretation": "Gözlemsel verilere dayanan bu sonuçlar doğrudan atletik performansa uyarlanamaz ve temkinli yorumlanmalıdır.",
+      "limitation": "Analiz edilen karşılaştırmaların çoğunun NutriGrade sistemine göre düşük veya çok düşük kesinlik derecesine sahip olması.",
+      "skip": false,
+      "pmid": "32770356",
+      "source_title": "An updated systematic review and meta-analysis on adherence to mediterranean diet and risk of cancer.",
+      "year": "2021",
+      "due": "2026-12-13T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
