@@ -1027,6 +1027,21 @@
       "due": "2026-12-14T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b1ce910669944ad5fba2a76"
+    },
+    {
+      "text": "Çocukluk döneminde uyku alışkanlıkları tartışılırken, toplam sürenin önemi sıkça vurgulanır. Peki, uykunun erken yaşlardaki kilo gelişimi üzerindeki rolünü ne kadar net gözlemleyebiliyoruz?\n\nProspektif çalışmaları inceleyen sistematik bir derleme ve meta-analiz, pediatrik popülasyonda uyku süresi ile obezite gelişimini değerlendirdi (42 çalışma, takip süresi en az 1 yıl). Araştırma sonuçlarına göre, erken çocukluk döneminde kısa uyku süresi fazla kilolu veya obez olma riskinde artış ile ilişkili bulundu (8 çalışma, 31.104 katılımcı, risk oranı [RR]: 1,57; %95 güven aralığı 1,40-1,76; p < 0,001). Risk oranı (RR), iki grup arasındaki olay görülme oranını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler prospektif gözlemsel çalışmalara dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çalışmalarda önemli düzeyde heterojenlik bulunmasıdır.\n\nBenim çıkarımım, uyku düzenini yalnızca bir zaman yönetimi problemi olarak görmemek. Günün sonunda ekran süresini sınırlamak veya sakin bir ortam oluşturmak gibi basit alışkanlıklar, uyku rutininize olumlu katkı sağlayabilir.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/29401314/\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/29401314/",
+      "title": "Çocuklukta Uyku Süresi ve Obezite Riski İlişkisi",
+      "stat": "1,57 RR",
+      "stat_label": "Erken Çocukluk Döneminde Kısa Uykuda Obezite Riski (8 Çalışma, 31.104 Katılımcı)",
+      "finding": "Erken çocuklukta kısa uyku süresi obezite gelişim riski ile ilişkilidir (RR: 1,57; %95 GA 1,40-1,76; p < 0,001; 8 çalışma, 31.104 katılımcı).",
+      "interpretation": "Gözlemsel verilere dayanır; nedensellik kanıtlamaz. Doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "Analiz edilen çalışmalarda önemli düzeyde heterojenlik bulunması.",
+      "skip": false,
+      "pmid": "29401314",
+      "source_title": "Sleep duration and incidence of obesity in infants, children, and adolescents: a systematic review and meta-analysis of prospective studies.",
+      "year": "2018",
+      "due": "2026-12-15T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
