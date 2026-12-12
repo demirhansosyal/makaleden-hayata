@@ -1043,6 +1043,21 @@
       "due": "2026-12-15T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b1d7f3cbc9ba00e327a73bd"
+    },
+    {
+      "text": "Diyabet yönetiminde lif tüketiminin rolünü incelerken, genellikle tek tip besin kısıtlamalarına odaklanıyoruz; peki lif alımının metabolik süreçler üzerindeki etkilerini ne kadar net gözlemleyebiliyoruz?\n\nAvrupa genelinde 10,8 yıl süren ve 11.559 tip 2 diyabetli katılımcı ile 15,258 kişilik bir alt kohortu içeren bir prospektif case-cohort çalışması ve meta-analiz, diyet lifi alımı ile tip 2 diyabet riski arasındaki ilişkiyi değerlendirdi. Araştırma sonuçlarına göre, EPIC-InterAct çalışmasında diyet lifi alımı en yüksek çeyrekte (Q4), en düşük çeyreğe (Q1) kıyasla daha düşük diyabet riski ile ilişkili bulundu (HRQ4 vs Q1 0,82; %95 güven aralığı 0,69, 0,97). Tehlike oranı (HR), iki grup arasındaki olay görülme hızını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, gözlenen bu ilişkilerin vücut kitle indeksi (BMI) ayarlandıktan sonra zayıflaması ve istatistiksel olarak anlamını yitirmesidir.\n\nBenim çıkarımım, lif tüketimini tek bir besine indirgememek. Haftalık rutininizde tam tahıllar ve sebze çeşitliliğini artırarak lif alımınızı kademeli olarak destekleyebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26021487/",
+      "title": "Diyet Lifi ve Tip 2 Diyabet Riski",
+      "stat": "0.82",
+      "stat_label": "HR (Q4 vs Q1)",
+      "finding": "10,8 yıllık takip süresince 11,559 katılımcıda lif alımı ve diyabet riski incelenmiş, HRQ4 vs Q1 0.82 (%95 CI 0.69, 0.97) olarak saptanmıştır.",
+      "interpretation": "Gözlemsel verilere dayanır; yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve atletik performansa uyarlanamaz.",
+      "limitation": "İlişkilerin vücut kitle indeksi (BMI) ayarlandıktan sonra zayıflaması ve istatistiksel olarak anlamını yitirmesidir.",
+      "skip": false,
+      "pmid": "26021487",
+      "source_title": "Dietary fibre and incidence of type 2 diabetes in eight European countries: the EPIC-InterAct Study and a meta-analysis of prospective studies.",
+      "year": "2015",
+      "due": "2026-12-15T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
