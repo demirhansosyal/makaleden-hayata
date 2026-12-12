@@ -995,6 +995,21 @@
       "due": "2026-12-13T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b1c41b78f298016c657753a"
+    },
+    {
+      "text": "Tabağımızdaki renk çeşitliliğinin kronik hastalıklar ve yaşam süresi üzerindeki rolünü incelerken, genellikle tek besin öğelerine odaklanıyoruz; peki bu alışkanlıkların genel sağlık üzerindeki etkilerini ne kadar net gözlemleyebiliyoruz?\n\nProspektif çalışmaları inceleyen sistematik bir derleme ve doz-yanıt meta-analizi, meyve ve sebze tüketimi ile kardiyovasküler hastalık, toplam kanser ve tüm nedenlere bağlı ölüm riskini değerlendirdi (95 çalışma, 142 yayın).\n\nAraştırma sonuçlarına göre, meyve ve sebzeler kombinasyonu için yapılan analizde, günlük her 200 gramlık artış başına özet göreceli risk (RR) koroner kalp hastalığı için 0,92 (%95 güven aralığı: 0,90-0,94, I² = %0, n = 15) olarak saptandı. Göreceli risk (RR), iki grup arasındaki olay görülme oranını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel prospektif kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, gözlemsel tasarıma dayanması nedeniyle artık karıştırıcı faktör olasılığının tamamen dışlanamamasıdır.\n\nBenim çıkarımım, sebze ve meyve tüketimini yalnızca tek tip bir besine indirgememek. Tabağınıza farklı renklerde ve çeşitlerde bitkisel gıdaları kademeli olarak ekleyerek rutininizi zenginleştirebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28338764/",
+      "title": "Meyve ve Sebze Tüketimi ve Sağlık",
+      "stat": "0,92 RR",
+      "stat_label": "Günlük 200 g/gün artış başına koroner kalp hastalığı riski (95 GA 0,90-0,94)",
+      "finding": "Günlük her 200 g/gün meyve ve sebze artışı, koroner kalp hastalığı riskinde 0,92 RR ile ilişkilendirilmiştir (%95 GA 0,90-0,94, n=15).",
+      "interpretation": "Bu gözlemsel bulgular, bitkisel çeşitliliği artırmanın genel sağlık hedeflerini destekleyebileceğini göstermektedir.",
+      "limitation": "Çalışmanın temel kısıtlılığı, gözlemsel tasarıma dayanması nedeniyle artık karıştırıcı faktör olasılığının tamamen dışlanamamasıdır.",
+      "skip": false,
+      "pmid": "28338764",
+      "source_title": "Fruit and vegetable intake and the risk of cardiovascular disease, total cancer and all-cause mortality-a systematic review and dose-response meta-analysis of prospective studies.",
+      "year": "2017",
+      "due": "2026-12-14T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
