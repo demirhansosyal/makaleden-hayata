@@ -1011,6 +1011,21 @@
       "due": "2026-12-14T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b1ce8c9bc9ba00e324dfa7c"
+    },
+    {
+      "text": "Çocuklarda fiziksel aktivitenin bilişsel işlevler ve okul başarısı üzerindeki rolünü incelerken genellikle sadece fiziksel sağlığa odaklanıyoruz; peki hareketin zihinsel performans üzerindeki etkilerini ne kadar net gözlemleyebiliyoruz?\n\n6-12 yaş aralığındaki preadolescent çocukları inceleyen 31 müdahale çalışmasını kapsayan bir sistematik derleme ve meta-analiz, fiziksel aktivitenin yürütücü işlevler, dikkat ve akademik başarı üzerindeki etkilerini değerlendirdi.\n\nAraştırma sonuçlarına göre, akut fiziksel aktivitenin dikkat üzerinde olumlu bir etkisi saptanırken (g=0,43; %95 güven aralığı=0,09, 0,77; 6 çalışma), standartlaştırılmış etki büyüklüğü, iki grup arasındaki ortalama farkın ortak standart sapmaya bölünmesiyle elde edilen istatistiksel bir ölçüttür ve asla yüzde ifade etmez. Bu veriler randomize kontrollü müdahale çalışmalarına dayanır; ancak sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların farklı çalışma tasarımları ve müdahale süreleri içermesidir.\n\nBenim çıkarımım, çocukların hareket rutinini yalnızca tek tip egzersizlere indirgememek. Günlük akışa farklı oyun ve aktivite türlerini kademeli olarak dahil ederek zihinsel odaklanmayı destekleyebilirsiniz.\n\n#SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/29054748/",
+      "title": "Fiziksel Aktivite ve Bilişsel Performans",
+      "stat": "g=0,43",
+      "stat_label": "Akut aktivitenin dikkate etkisi (%95 GA: 0,09-0,77, 6 çalışma)",
+      "finding": "Akut fiziksel aktivite dikkat üzerinde olumlu bir etki gösterirken (g=0,43; %95 CI=0,09, 0,77; 6 çalışma), uzun süreli programlar yürütücü işlevleri destekler.",
+      "interpretation": "Bu veriler randomize kontrollü müdahalelere dayanır; sonuçlar doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların farklı çalışma tasarımları ve müdahale süreleri içermesidir.",
+      "skip": false,
+      "pmid": "29054748",
+      "source_title": "Effects of physical activity on executive functions, attention and academic performance in preadolescent children: a meta-analysis.",
+      "year": "2018",
+      "due": "2026-12-14T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
