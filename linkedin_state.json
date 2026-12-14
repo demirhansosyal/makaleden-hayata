@@ -1059,6 +1059,21 @@
       "due": "2026-12-15T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b1d7f69bc9ba00e327a7ceb"
+    },
+    {
+      "text": "Günlük hareketliliğin yaşam süresi üzerindeki rolü sıkça tartışılır; peki farklı yoğunluklardaki aktivitelerin ve hareketsizliğin bu süreçteki etkilerini ne kadar net gözlemleyebiliyoruz?\n\nSekiz prospektif kohort çalışmasını (n=36.383 katılımcı, ortalama yaş 62,6 yıl, %72,8 kadın, medyan takip 5,8 yıl, aralık 3,0-14,5 yıl, 2149 ölüm) inceleyen bir sistematik derleme ve uyumlaştırılmış meta-analiz, ivmeölçer ölçümlü fiziksel aktivite ve sedanter sürenin tüm nedenlere bağlı ölüm ile ilişkisini değerlendirdi.\n\nAraştırma sonuçlarına göre, en az aktif gruba (referans) kıyasla en aktif dördüncü çeyrekteki katılımcılarda ölüm için tehlike oranı HR 0,27 olarak saptandı (%95 güven aralığı 0,23 ila 0,32). Tehlike oranı (HR), iki grup arasındaki olay görülme hızını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel prospektif kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, harmonizasyon zorlukları (örneğin ivmeölçerin bileğe takılması) nedeniyle bazı çalışmaların kapsam dışı bırakılmasıdır.\n\nBenim çıkarımım, günlük hareketliliği yalnızca uzun egzersiz seanslarına indirgememek. Gün içindeki kesintisiz oturma sürelerini bölmek için kısa yürüyüş molaları planlayabilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/31434697/",
+      "title": "Fiziksel Aktivite ve Yaşam Süresi İlişkisi",
+      "stat": "HR 0,27",
+      "stat_label": "En aktif çeyrek vs referans (ölüm tehlike oranı)",
+      "finding": "En aktif grupta ölüm tehlike oranı 0,27 olarak saptandı (95% CI 0,23-0,32; n=36.383, medyan takip 5,8 yıl).",
+      "interpretation": "Gözlemsel verilere dayanır; yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve atletik performansa uyarlanamaz.",
+      "limitation": "Çalışmanın bir kısıtlılığı, harmonizasyon zorlukları nedeniyle bazı araştırmaların kapsam dışı bırakılmasıdır.",
+      "skip": false,
+      "pmid": "31434697",
+      "source_title": "Dose-response associations between accelerometry measured physical activity and sedentary time and all cause mortality: systematic review and harmonised meta-analysis.",
+      "year": "2019",
+      "due": "2026-12-16T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
