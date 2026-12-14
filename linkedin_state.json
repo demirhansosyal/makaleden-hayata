@@ -1075,6 +1075,21 @@
       "due": "2026-12-16T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b202bc3e022cf3337a08f38"
+    },
+    {
+      "text": "Uyku düzenini sadece bir zaman yönetimi problemi olarak ele alırken, sistemik inflamasyon üzerindeki olası yansımalarını göz ardı edebiliyoruz; peki uyku bozukluklarının biyolojik belirteçlerle ilişkisini ne kadar net gözlemleyebiliyoruz?\n\nYetmiş iki çalışmayı (n > 50.000 katılımcı) inceleyen sistematik bir derleme ve meta-analiz, uyku bozukluğu ve süresi ile dolaşımdaki inflamasyon belirteçleri arasındaki ilişkiyi değerlendirdi. Araştırma sonuçlarına göre, uyku bozukluğu C-reaktif protein (CRP) düzeyleri ile ilişkili bulunurken, etki büyüklüğü .12 olarak saptandı (%95 güven aralığı = .05-.19). Standartlaştırılmış etki büyüklüğü, iki grup arasındaki ortalama farkın ortak standart sapmaya bölünmesiyle elde edilen istatistiksel bir ölçüttür ve asla yüzde ifade etmez. Bu veriler gözlemsel kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın temel bir kısıtlılığı, analiz edilen çalışmalar arasında bazı heterojenlikler bulunmasıdır.\n\nBenim çıkarımım, uyku kalitesini tek boyutlu değerlendirmemek. Yatmadan önce ekran süresini sınırlamak veya odanın ışık ve sıcaklık dengesini optimize etmek gibi pratik adımlarla uyku ortamınızı kademeli olarak destekleyebilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26140821/",
+      "title": "Uyku Düzeni ve İnflamasyon İlişkisi",
+      "stat": "ES .12",
+      "stat_label": "CRP ve uyku bozukluğu ilişkisi (%95 GA .05-.19, n>50.000)",
+      "finding": "Uyku bozukluğu C-reaktif protein (CRP) düzeyleri ile ilişkili bulunurken, etki büyüklüğü .12 olarak saptandı.",
+      "interpretation": "Uyku kalitesini sadece süreye indirgememek ve çevresel faktörleri kademeli olarak düzenlemek faydalı olabilir.",
+      "limitation": "Analiz edilen çalışmalar arasında bazı heterojenlikler bulunması kısıtlılık oluşturmaktadır.",
+      "skip": false,
+      "pmid": "26140821",
+      "source_title": "Sleep Disturbance, Sleep Duration, and Inflammation: A Systematic Review and Meta-Analysis of Cohort Studies and Experimental Sleep Deprivation.",
+      "year": "2016",
+      "due": "2026-12-16T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
