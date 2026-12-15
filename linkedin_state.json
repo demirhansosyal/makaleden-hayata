@@ -1107,6 +1107,21 @@
       "due": "2026-12-17T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b21b84650f299d0d08d3d4e"
+    },
+    {
+      "text": "Fiziksel aktivitenin ruh sağlığı üzerindeki potansiyel koruyucu etkileri üzerine yapılan tartışmalarda, verilerin nasıl bir tablo çizdiğini anlamak önemli. 49 farklı prospektif kohort çalışmasını kapsayan bir meta-analiz, 266.939 katılımcıyı toplam 1,8 milyon kişi-yıl boyunca takip ederek fiziksel aktivite düzeyi ile depresyon gelişimi arasındaki ilişkiyi inceledi.\n\nAraştırma sonuçlarına göre, düşük aktivite seviyesine kıyasla yüksek aktivite düzeyine sahip bireylerde depresyon geliştirme olasılığı daha düşük bulundu (düzeltilmiş olasılık oranı [OR]: 0,83; %95 güven aralığı 0,79-0,88). Olasılık oranı (OR), iki grup arasındaki durum gelişme şansını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel çalışmalara dayanır; dolayısıyla birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çalışmalarda yayın yanlılığı saptanmasıdır.\n\nBenim çıkarımım, hareket rutinini yoğunluk odaklı bir görev olarak görmemek. Günlük hayatınıza ekleyeceğiniz kısa ve düzenli hareket molaları, aktivite hacminizi kademeli olarak artırabilir. Haftalık planınızda, yüksek eforlu antrenmanlar kadar, gün içindeki küçük hareketleri de bir kazanım olarak değerlendirmeyi deneyebilirsiniz.\n\n#SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/29690792/",
+      "title": "Fiziksel Aktivite ve Depresyon İlişkisi: Veriler Ne Söylüyor?",
+      "stat": "OR 0,83",
+      "stat_label": "Yüksek vs. Düşük fiziksel aktivite (depresyon gelişimi)",
+      "finding": "Yüksek aktivite düzeyine sahip bireylerde depresyon gelişme olasılığı daha düşük saptandı (Düzeltilmiş OR=0,83; %95 CI 0,79-0,88).",
+      "interpretation": "Aktiviteyi sadece antrenmana indirgemeyin; gün içindeki hareketleri de bir kazanım olarak görün.",
+      "limitation": "Çalışma gözlemsel tasarıma sahip olduğu için nedensellik kanıtlamaz ve analiz edilen verilerde yayın yanlılığı mevcuttur.",
+      "skip": false,
+      "pmid": "29690792",
+      "source_title": "Physical Activity and Incident Depression: A Meta-Analysis of Prospective Cohort Studies.",
+      "year": "2018",
+      "due": "2026-12-17T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
