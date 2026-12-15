@@ -1091,6 +1091,21 @@
       "due": "2026-12-16T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b202be2e022cf3337a09638"
+    },
+    {
+      "text": "Tabaklarımızdaki tahıl seçimlerini dönemsel trendlere göre şekillendirirken, bu tercihlerin kronik süreçler üzerindeki uzun vadeli yerini ne kadar geniş bir çerçevede ele alabiliyoruz?\n\nProspektif çalışmaların verilerini inceleyen sistematik bir derleme ve doz-yanıt meta-analizi, tam tahıl tüketimi ile kardiyovasküler hastalıklar, kanser ve mortalite arasındaki ilişkileri değerlendirdi (45 çalışma, 64 yayın).\n\nAraştırma sonuçlarına göre, tam tahıl alımında günlük 90 gramlık artış başına özet göreceli risk koroner kalp hastalığı için 0,81 olarak saptandı (%95 güven aralığı 0,75 ila 0,87; n=7 çalışma). Göreceli risk, iki grup arasındaki olay görülme oranını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel prospektif kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen bazı çalışmalarda heterojenlik bulunmasıdır.\n\nBenim çıkarımım, tam tahıl tüketimini tek tip bir gıdaya indirgememek. Beyaz unlu alternatifler yerine tam tahıllı ekmek veya kahvaltılık gevrekleri rutininize kademeli olarak dahil edebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/27301975/",
+      "title": "Tam Tahıl Tüketimi ve Sağlık Üzerindeki Etkileri",
+      "stat": "0,81",
+      "stat_label": "Koroner Kalp Hastalığı Göreceli Riski (Günlük 90 g Artış Başına)",
+      "finding": "Günlük 90 gram tam tahıl artışı, koroner kalp hastalığı için göreceli riskin 0,81 olmasını sağladı (%95 GA 0,75-0,87, n=7 çalışma).",
+      "interpretation": "Bu bulgular, tam tahıl tüketiminin kronik hastalık riskini azaltmaya yönelik diyet kılavuzlarını destekleyebileceğini göstermektedir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, analiz edilen bazı çalışmalarda heterojenlik bulunmasıdır.",
+      "skip": false,
+      "pmid": "27301975",
+      "source_title": "Whole grain consumption and risk of cardiovascular disease, cancer, and all cause and cause specific mortality: systematic review and dose-response meta-analysis of prospective studies.",
+      "year": "2016",
+      "due": "2026-12-17T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
