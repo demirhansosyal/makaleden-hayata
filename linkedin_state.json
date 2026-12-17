@@ -1139,6 +1139,21 @@
       "due": "2026-12-18T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b24265ab39652c37ae5a25e"
+    },
+    {
+      "text": "Yaşlanma süreçlerinde zihinsel performansın korunmasını ele alırken, genellikle genel sağlık önerilerine odaklanıyoruz; peki beslenme düzeninin bilişsel işlevler üzerindeki etkilerini ne kadar net gözlemleyebiliyoruz?\n\nİspanya'da yürütülen, kardiyovasküler risk taşıyan 447 sağlıklı gönüllüyü kapsayan paralel gruplu bir randomize kontrollü çalışma, zeytinyağı veya kuruyemiş ile takviye edilmiş Akdeniz diyetinin bilişsel işlevler üzerindeki etkilerini inceledi (ortalama yaş 66,9 yıl, %52,1 kadın, medyan takip 4,1 yıl, 334 katılımcı tamamladı).\n\nAraştırma sonuçlarına göre, kontrol diyetine kıyasla zeytinyağı takviyeli Akdeniz diyeti küresel biliş kompozit skorlarında başlangıca göre artış sağladı (ortalama değişim z skoru 0,05, %95 güven aralığı -0,11 - 0,21; p = 0,005 kontrol grubuna karşı). Bu veriler randomize kontrollü müdahale çalışmalarına dayanır; ancak sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, takip süresinin bilişsel değişimleri gözlemek için sınırlı kalabilmesi ve tüm testlerde gruplar arası tutarlı farklar gözlenmemiş olmasıdır.\n\nBenim çıkarımım, beslenme düzenini tek tip gıdalara indirgememek. Haftalık rutininize zeytinyağı gibi kaliteli yağ kaynaklarını kademeli olarak dahil edebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/25961184/\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/25961184/",
+      "title": "Akdeniz Diyeti ve Yaşla Gelen Bilişsel Gerileme",
+      "stat": "p = 0,005",
+      "stat_label": "Küresel biliş kompozit skor değişiminde zeytinyağı grubunun kontrole kıyasla anlamlı farkı",
+      "finding": "Zeytinyağı takviyeli Akdeniz diyeti grubunda küresel biliş kompozit skor değişimi 0,05 (%95 GA -0,11 - 0,21; p = 0,005 vs kontrol) olarak saptandı.",
+      "interpretation": "Zeytinyağı ile takviye edilen beslenme modelleri, ileri yaşlarda bilişsel işlevlerin desteklenmesine katkı sağlayabilir.",
+      "limitation": "Çalışmanın takip süresinin sınırlı kalması ve bazı bilişsel testlerde gruplar arasında belirgin fark gözlenmemesi.",
+      "skip": false,
+      "pmid": "25961184",
+      "source_title": "Mediterranean Diet and Age-Related Cognitive Decline: A Randomized Clinical Trial.",
+      "year": "2015",
+      "due": "2026-12-18T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
