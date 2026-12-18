@@ -1171,6 +1171,21 @@
       "due": "2026-12-19T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b24f0594242b7afb63b2bf2"
+    },
+    {
+      "text": "Uyku kalitesini artırmaya yönelik yaklaşımları değerlendirirken, zihin odaklı pratiklerin etkilerini ne kadar net gözlemleyebiliyoruz?\n\nMindfulness meditasyonunun uyku kalitesine etkisini inceleyen sistematik derleme ve meta-analiz, 3303 kayıt arasından 18 randomize kontrollü çalışmayı (1654 katılımcı) değerlendirdi. Araştırma sonuçlarına göre, spesifik aktif kontrollere kıyasla takip döneminde mindfulness meditasyonunun uyku kalitesi üzerinde anlamlı bir etkisi saptanmadı (etki büyüklüğü ES -0,14, %95 güven aralığı -0,62 ila 0,34). Buna karşın, spesifik aktif kontrol gruplarının yanı sıra nonspecific aktif kontrollerle yapılan değerlendirmelerde farklı sonuçlar da rapor edilmiştir. Standartlaştırılmış etki büyüklüğü, iki grup arasındaki ortalama farkın ortak standart sapmaya bölünmesiyle elde edilen istatistiksel bir ölçüttür ve asla yüzde ifade etmez. Bu veriler randomize kontrollü müdahale çalışmalarına dayanır; ancak sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen bazı çalışmalarda kanıt gücünün düşük olmasıdır.\n\nBenim çıkarımım, uyku kalitesini destekleyen yöntemleri tek bir uygulamaya indirgememek. Yatmadan önce zihni sakinleştiren nefes egzersizleri gibi pratik adımlarla uyku ortamınızı kademeli olarak destekleyebilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30575050/\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30575050/",
+      "title": "Mindfulness meditasyonu ve uyku kalitesi",
+      "stat": "ES -0,14",
+      "stat_label": "Takip döneminde spesifik aktif kontrollere kıyasla etki büyüklüğü",
+      "finding": "Mindfulness meditasyonunun spesifik aktif kontrollere kıyasla takipte uyku kalitesine etkisi ES -0,14 (%95 GA -0,62 ila 0,34) olarak saptandı.",
+      "interpretation": "Zihin odaklı pratikler uyku rutinini destekleyebilir ancak tek başına tüm uyku problemlerini çözmeyebilir.",
+      "limitation": "Analiz edilen bazı çalışmalarda kanıt gücünün düşük olması.",
+      "skip": false,
+      "pmid": "30575050",
+      "source_title": "The effect of mindfulness meditation on sleep quality: a systematic review and meta-analysis of randomized controlled trials.",
+      "year": "2019",
+      "due": "2026-12-19T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
