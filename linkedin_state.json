@@ -1187,6 +1187,21 @@
       "due": "2026-12-19T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b2574952b182f5020b97e61"
+    },
+    {
+      "text": "Akdeniz tipi beslenme modelinin tip 2 diyabet yönetimi üzerindeki etkisi hakkında sıkça fikir yürütülür; peki klinik veriler bu beslenme tarzını düşük yağlı diyetlerle kıyasladığımızda bize ne söylüyor?\n\nTip 2 diyabet ve prediyabet süreçlerini ele alan bu sistematik derleme ve meta-analiz, 8 meta-analiz ile 5 randomize kontrollü çalışmayı (RCT) inceleyerek glisemik kontrol, kardiyovasküler risk faktörleri ve metabolik sendrom remisyonu üzerindeki sonuçları değerlendirdi.\n\nAraştırma bulgularına göre, 6 aydan uzun süreli 3 randomize kontrollü çalışmanın meta-analizi, Akdeniz diyetinin düşük yağlı diyetlere kıyasla glisemik kontrolü desteklediğini göstermektedir. Ayrıca, iki uzun süreli randomize kontrollü çalışmanın verileri, Akdeniz diyeti uygulayanlarda metabolik sendromdan remisyona girme olasılığının, kontrol diyetlerine kıyasla %49 daha yüksek olduğunu ortaya koymuştur. Bu çalışma randomize kontrollü müdahalelere dayanır; ancak bu veriler tip 2 diyabet yönetimine ilişkindir ve sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, verilerin 2015 yılı öncesine dayanması nedeniyle güncel klinik uygulamalardaki potansiyel değişimleri yansıtamayabilmesidir.\n\nBenim çıkarımım, beslenme düzenini tek tip gıdalara indirgememek. Haftalık planınıza tam tahıllar veya sebze çeşitliliğini kademeli olarak dahil edebilirsiniz.\n\n#Beslenme #Tip2Diyabet #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26260349/",
+      "title": "Tip 2 Diyabet Yönetiminde Akdeniz Tipi Beslenme",
+      "stat": "49% daha yüksek",
+      "stat_label": "Akdeniz diyetinde metabolik sendromdan remisyona girme olasılığı",
+      "finding": "Düşük yağlı diyetlerle kıyaslandığında, Akdeniz diyeti tip 2 diyabetli bireylerde daha iyi glisemik kontrol ile ilişkilendirilmiştir.",
+      "interpretation": "Akdeniz diyeti, tip 2 diyabetli bireylerin metabolik sağlığını desteklemek için uygun bir beslenme stratejisi olabilir.",
+      "limitation": "Meta-analize dahil edilen verilerin 2015 yılı ile sınırlı olması, güncel beslenme protokollerindeki bazı gelişmeleri kapsamayabilir.",
+      "skip": false,
+      "pmid": "26260349",
+      "source_title": "A journey into a Mediterranean diet and type 2 diabetes: a systematic review with meta-analyses.",
+      "year": "2015",
+      "due": "2026-12-20T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
