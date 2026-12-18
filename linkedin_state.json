@@ -1155,6 +1155,21 @@
       "due": "2026-12-18T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b2426705a85e6ebc5a2ebd2"
+    },
+    {
+      "text": "Gençlerin ruh sağlığı ve fiziksel aktivite arasındaki bağı incelerken, genellikle sadece hareket miktarını konuşuyoruz; peki bu ilişkinin arkasındaki bilimsel tabloyu ne kadar net gözlemleyebiliyoruz?\n\nÇocuklar ve ergenlerde fiziksel aktivite ile sedanter davranışların ruh sağlığı üzerindeki rolünü değerlendiren sistematik bir derleme ve meta-analiz, 114 orijinal makaleyi inceledi (4 randomize kontrollü çalışma, 14 randomize olmayan çalışma, 28 prospektif longitudinal çalışma ve 68 kesitsel çalışma).\n\nAraştırma sonuçlarına göre, 6-18 yaş aralığındaki çocuk ve ergenlerde fiziksel aktivitenin ruh sağlığı üzerinde küçük ama anlamlı bir genel etkisi saptandı (etki büyüklüğü 0,173, %95 güven aralığı 0,106-0,239, p < 0,001, çalışmalar arası heterojenlik [I²] = %11,3). Standartlaştırılmış etki büyüklüğü, iki grup arasındaki ortalama farkın ortak standart sapmaya bölünmesiyle elde edilen istatistiksel bir ölçüttür ve asla yüzde ifade etmez. Bu veriler randomize kontrollü ve gözlemsel çalışmalara dayanır; dolayısıyla gözlemsel kısımları yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, okul öncesi dönem (2-5 yaş) üzerine kanıtların neredeyse hiç bulunmamasıdır.\n\nBenim çıkarımım, hareket rutinini sadece bir performans hedefi olarak görmemek. Günlük planınıza ekleyeceğiniz kısa ve keyifli yürüyüş molalarıyla aktivite hacminizi kademeli olarak destekleyebilirsiniz.\n\n#SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30993594/",
+      "title": "Çocuk ve Ergenlerde Fiziksel Aktivite ve Ruh Sağlığı",
+      "stat": "0,173",
+      "stat_label": "Etki Büyüklüğü (%95 GA 0,106-0,239)",
+      "finding": "6-18 yaş arası çocuk ve ergenlerde fiziksel aktivitenin ruh sağlığı üzerinde anlamlı etkisi saptandı (etki büyüklüğü 0,173, p < 0,001).",
+      "interpretation": "Fiziksel aktivite çocuk ve ergenlerin ruh sağlığını destekleyebilir ancak doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "Okul öncesi dönem (2-5 yaş) üzerine kanıtların neredeyse hiç bulunmaması çalışmanın bir kısıtlılığıdır.",
+      "skip": false,
+      "pmid": "30993594",
+      "source_title": "Role of Physical Activity and Sedentary Behavior in the Mental Health of Preschoolers, Children and Adolescents: A Systematic Review and Meta-Analysis.",
+      "year": "2019",
+      "due": "2026-12-19T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
