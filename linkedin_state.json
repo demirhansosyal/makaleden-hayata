@@ -1219,6 +1219,21 @@
       "due": "2026-12-20T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b26c0d0425e7504c44b4aef"
+    },
+    {
+      "text": "Kronik süreçlerin takibinde beslenme modellerinin uzun vadeli etkilerini değerlendirirken, kapsamlı derlemeler bize ne söylüyor?\n\nAvrupa Diyabet Araştırma Derneği'nin klinik kılavuzlarını güncellemek amacıyla yürütülen bu sistematik derleme ve meta-analiz; prospektif kohort çalışmalarını ve randomize kontrollü çalışmaları inceleyerek Akdeniz diyetinin kardiyovasküler hastalıklar üzerindeki etkilerini değerlendirdi (toplam 41 rapor; 3 randomize kontrollü çalışma ve 38 kohort).\n\nAraştırma sonuçlarına göre, randomize kontrollü çalışmaların meta-analizi, Akdeniz diyetinin toplam kardiyovasküler hastalık insidansı üzerinde faydalı bir etkiye sahip olduğunu gösterdi (göreli risk [RR]: 0,62; %95 güven aralığı: 0,50, 0,78). Göreli risk (RR), iki grup arasındaki olay görülme oranını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler randomize kontrollü çalışmalara dayanır; ancak sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların farklı popülasyon yapıları barındırmasıdır.\n\nBenim çıkarımım, beslenme düzenini tek tip gıdalara indirgememek. Haftalık planınıza sebze ve kaliteli yağ kaynaklarını kademeli olarak dahil edebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30676058/\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30676058/",
+      "title": "Akdeniz Diyeti ve Kardiyovasküler Risk",
+      "stat": "RR: 0,62",
+      "stat_label": "Toplam Kardiyovasküler Hastalık İnsidansı (%95 GA: 0,50-0,78, RCT meta-analizi)",
+      "finding": "Akdeniz diyeti, randomize kontrollü çalışmalarda toplam kardiyovasküler hastalık insidansını düşürmede etkili bulundu.",
+      "interpretation": "Bu bulgular, Akdeniz diyeti modelinin kardiyovasküler sağlık üzerindeki potansiyel koruyucu rolünü desteklemektedir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların farklı popülasyon yapıları barındırmasıdır.",
+      "skip": false,
+      "pmid": "30676058",
+      "source_title": "Mediterranean diet, cardiovascular disease and mortality in diabetes: A systematic review and meta-analysis of prospective cohort studies and randomized clinical trials.",
+      "year": "2020",
+      "due": "2026-12-21T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
