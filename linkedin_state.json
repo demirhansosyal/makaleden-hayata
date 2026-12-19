@@ -1203,6 +1203,21 @@
       "due": "2026-12-20T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b2574df81f4f96425dd2eab"
+    },
+    {
+      "text": "Antrenman planlarında hacmi artırırken, kas kütlesi üzerindeki yansımalarını ne kadar net gözlemleyebiliyoruz?\n\n15 çalışmadan 34 tedavi grubunu inceleyen sistematik bir derleme ve meta-analiz, haftalık direnç egzersizi hacmi ile kas kütlesindeki değişimler arasındaki ilişkiyi değerlendirdi.\n\nAraştırma sonuçlarına göre, haftalık setler sürekli bir değişken olarak ele alındığında hacmin kas boyutundaki değişimler üzerinde anlamlı bir etkisi olduğu saptandı (p = 0,002). Her ek set, 0,023 etki büyüklüğü artışıyla ilişkilendirilirken, bu durum yüzde kazancında %0,37'lik bir artışa karşılık geldi. Standartlaştırılmış etki büyüklüğü, iki grup arasındaki ortalama farkın ortak standart sapmaya bölünmesiyle elde edilen istatistiksel bir ölçüttür ve asla yüzde ifade etmez. Bu veriler sistematik derleme ve meta-analiz çalışmalarına dayanır; dolayısıyla gözlemsel kısımları yalnızca birliktelik gösterir ve sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın temel bir kısıtlılığı, dahil edilen çalışmaların farklı hacim ve popülasyon yapıları barındırmasıdır.\n\nBenim çıkarımım, hacim artışını tek seferde büyük adımlarla yapmak yerine kademeli bir şekilde planlamak. Haftalık antrenman rutininize set sayısını yavaş yavaş ekleyerek kas gelişimini destekleyebilirsiniz.\n\n#DirençAntrenmanı #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/27433992/",
+      "title": "Direnç Egzersizi Hacmi ve Kas Kütlesi İlişkisi",
+      "stat": "0,023",
+      "stat_label": "Ek set başına etki büyüklüğü artışı (p = 0,002)",
+      "finding": "Her ek set, 0,023 etki büyüklüğü artışıyla ilişkilendirilmiş ve bu durum yüzde kazancında %0,37'lik bir artışa karşılık gelmiştir (p = 0,002).",
+      "interpretation": "Haftalık antrenman hacmini kademeli olarak artırmak, kas kütlesi gelişimini destekleyebilir.",
+      "limitation": "Analiz edilen çalışmaların farklı hacim ve popülasyon yapıları barındırması temel kısıtlılıktır.",
+      "skip": false,
+      "pmid": "27433992",
+      "source_title": "Dose-response relationship between weekly resistance training volume and increases in muscle mass: A systematic review and meta-analysis.",
+      "year": "2017",
+      "due": "2026-12-20T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
