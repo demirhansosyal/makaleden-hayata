@@ -1251,6 +1251,21 @@
       "due": "2026-12-21T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b28126a0a2e7b2b4284ed30"
+    },
+    {
+      "text": "Mobil cihaz kullanımı ile günlük alışkanlıklar arasındaki bağı incelerken, genellikle sadece geçirilen süreye odaklanıyoruz; peki bu sürecin zihinsel ve fiziksel yansımalarını ne kadar net gözlemleyebiliyoruz?\n\nÜniversite öğrencilerini kapsayan 40 çalışmayı ve toplam 33.650 katılımcıyı inceleyen sistematik bir derleme ve meta-analiz, mobil telefon bağımlılığı ile anksiyete, depresyon, dürtüsellik ve uyku kalitesi arasındaki ilişkileri değerlendirdi.\n\nAraştırma sonuçlarına göre, mobil telefon bağımlılığı ile uyku kalitesi arasında zayıf ila orta düzeyde pozitif bir korelasyon saptandı (özet r = 0,28, %95 güven aralığı 0,22-0,33, p < 0,001). Korelasyon katsayısı, iki değişken arasındaki doğrusal ilişkinin yönünü ve gücünü gösteren istatistiksel bir ölçüttür; nedensellik kanıtlamaz. Bu veriler gözlemsel çalışmalara dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa veya genel popülasyondan sporculara uyarlanamaz. Çalışmanın bir kısıtlılığı, incelenen çalışmaların çapraz kesitsel tasarıma sahip olması nedeniyle yönsel nedenselliğin kurulamamasıdır.\n\nBenim çıkarımım, ekran alışkanlıklarını yalnızca zaman kaybı olarak görmemek. Günün sonunda bildirimleri sınırlandırarak uyku rutininizi kademeli olarak destekleyebilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/32903205/",
+      "title": "Mobil Bağımlılık ve Uyku Kalitesi",
+      "stat": "r = 0,28",
+      "stat_label": "Mobil telefon bağımlılığı ile uyku kalitesi ilişkisi (özet korelasyon katsayısı, p < 0,001)",
+      "finding": "Üniversite öğrencilerinde mobil telefon bağımlılığı ile uyku kalitesi arasında zayıf ila orta düzeyde pozitif korelasyon bulundu (r = 0,28).",
+      "interpretation": "Bu veriler gözlemsel çalışmalara dayanır; yalnızca birliktelik gösterir ve doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "İncelenen çalışmaların çapraz kesitsel tasarıma sahip olması nedeniyle yönsel nedensellik kurulamamıştır.",
+      "skip": false,
+      "pmid": "32903205",
+      "source_title": "Correlations between mobile phone addiction and anxiety, depression, impulsivity, and poor sleep quality among college students: A systematic review and meta-analysis.",
+      "year": "2020",
+      "due": "2026-12-22T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
