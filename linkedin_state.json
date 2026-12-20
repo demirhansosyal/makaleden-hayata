@@ -1235,6 +1235,21 @@
       "due": "2026-12-21T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b26c22dc7a6e541bddb365d"
+    },
+    {
+      "text": "Günlük hareket miktarını artırmak ve sedanter yaşamı yönetmek modern süreçlerde sıkça ele alınan bir konu; peki giyilebilir aktivite takip cihazlarının bu sürece etkilerini ne kadar net gözlemleyebiliyoruz?\n\nYetişkinleri kapsayan kontrollü çalışmaları inceleyen sistematik bir derleme ve meta-analiz, tüketici odaklı giyilebilir aktivite takip cihazlarının fiziksel aktivite katılımı üzerindeki etkilerini değerlendirdi.\n\nAraştırma sonuçlarına göre, müdahale grubunda kontrol grubuna kıyasla günlük adım sayısında anlamlı bir artış saptandı (standartlaştırılmış ortalama fark [SMD] 0,24; %95 güven aralığı 0,16 ila 0,33; P < 0,001). Standartlaştırılmış etki büyüklüğü, iki grup arasındaki ortalama farkın ortak standart sapmaya bölünmesiyle elde edilen istatistiksel bir ölçüttür ve asla yüzde ifade etmez. Bu veriler kontrollü çalışmalara dayanır; ancak sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, dahil edilen çalışmaların performans yanlılığı açısından düşük risk taşımamasıdır.\n\nBenim çıkarımım, hareket rutinini yoğunluk odaklı bir görev olarak görmemek. Günlük hayatınıza ekleyeceğiniz kısa ve düzenli yürüyüş molalarıyla aktivite hacminizi kademeli olarak artırabilirsiniz.\n\n#SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/30977740/",
+      "title": "Giyilebilir Cihazlar ve Fiziksel Aktivite",
+      "stat": "SMD 0,24",
+      "stat_label": "Günlük Adım Sayısı (Kontrol Grubuna Karşı)",
+      "finding": "Giyilebilir aktivite takip cihazı kullanan yetişkinlerde günlük adım sayısında anlamlı artış görüldü (SMD 0,24; %95 GA 0,16-0,33; P < 0,001).",
+      "interpretation": "Kontrollü çalışmalara dayanır; giyilebilir takip cihazları günlük aktiviteyi izlemede destekleyici bir araç olabilir.",
+      "limitation": "Dahil edilen çalışmaların performans yanlılığı açısından düşük risk taşımaması bir kısıtlılıktır.",
+      "skip": false,
+      "pmid": "30977740",
+      "source_title": "Consumer-Based Wearable Activity Trackers Increase Physical Activity Participation: Systematic Review and Meta-Analysis.",
+      "year": "2019",
+      "due": "2026-12-21T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
