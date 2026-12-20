@@ -12582,5 +12582,31 @@
     "reposts": 0,
     "replies": 1,
     "thread_count": 3
+  },
+  {
+    "observed_at": "2026-12-21T02:44:32.448900+03:00",
+    "date": "2026-12-21",
+    "post_id": "6b097768776ce21276179803",
+    "due": "2026-11-27T14:00:00.000Z",
+    "age_hours": 561.7,
+    "metrics_updated_at": "2026-12-17T00:39:30.600Z",
+    "impressions": 34,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "thread_count": 3
+  },
+  {
+    "observed_at": "2026-12-21T02:44:32.448900+03:00",
+    "date": "2026-12-21",
+    "post_id": "6b0865fadba28007e9f3af09",
+    "due": "2026-11-27T07:00:00.000Z",
+    "age_hours": 568.7,
+    "metrics_updated_at": "2026-12-17T00:39:30.600Z",
+    "impressions": 30,
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "thread_count": 3
   }
 ]
