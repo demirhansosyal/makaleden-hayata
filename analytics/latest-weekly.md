@@ -1,4 +1,4 @@
-# Haftalık X raporu — 2026-12-14
+# Haftalık X raporu — 2026-12-21
 
 Hedef: 25 Ekim başlangıcı 683 + 2.000 net takipçi = 24 Kasım sonunda 2.683 toplam takipçi. Hedef garanti değildir.
 
