@@ -1315,6 +1315,21 @@
       "due": "2026-12-23T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b299a06df84f6ddc5e364d3"
+    },
+    {
+      "text": "Meyve ve sebze tüketiminin ruh sağlığıyla bağını incelerken, genellikle sadece genel beslenme alışkanlıklarına odaklanıyoruz; peki bu besinlerin depresyon riski üzerindeki etkilerini ne kadar net gözlemleyebiliyoruz?\n\nGenel popülasyonu kapsayan prospektif kohort çalışmalarını inceleyen sistematik bir derleme ve meta-analiz, meyve ve sebze tüketimi ile depresyon riski arasındaki ilişkileri değerlendirdi (10 çalışma, 227.852 katılımcı).\n\nAraştırma sonuçlarına göre, en yüksek meyve tüketimi kategorisinde bulunanların, en düşük kategoriye kıyasla depresyon riskinde anlamlı bir ters ilişki saptandı (kombine göreli risk [RR] = 0,86; %95 güven aralığı: 0,81-0,91; P < 0,01). Göreli risk (RR), iki grup arasındaki olay görülme oranını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa veya genel popülasyondan sporculara uyarlanamaz. Çalışmanın bir kısıtlılığı, incelenen epidemiyolojik araştırmaların çelişkili sonuçlar barındırmasıdır.\n\nBenim çıkarımım, beslenme düzenini tek tip gıdalara indirgememek. Haftalık planınıza sebze ve meyve çeşitliliğini kademeli olarak dahil edebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26691768/",
+      "title": "Meyve ve Sebze Tüketimi ile Depresyon Riski",
+      "stat": "RR: 0,86",
+      "stat_label": "En yüksek vs en düşük kategori meyve tüketimi",
+      "finding": "En yüksek meyve tüketimi kategorisinde depresyon risk oranı 0,86 (95% CI 0,81-0,91; P < 0,01) olarak gözlendi.",
+      "interpretation": "Gözlemsel veriler meyve tüketimi ile depresyon riski arasında ters bir ilişki olabileceğini düşündürmektedir.",
+      "limitation": "İncelenen epidemiyolojik araştırmaların çelişkili sonuçlar barındırması.",
+      "skip": false,
+      "pmid": "26691768",
+      "source_title": "Fruit and vegetable consumption and the risk of depression: A meta-analysis.",
+      "year": "2016",
+      "due": "2026-12-24T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
