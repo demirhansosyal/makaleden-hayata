@@ -1267,6 +1267,21 @@
       "due": "2026-12-22T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b281283544619e1602677f0"
+    },
+    {
+      "text": "Bağırsak mikrobiyotasının metabolizma üzerindeki rolünü incelerken, genellikle tek tip besin önerilerine odaklanıyoruz; peki bu ekosistemin kilo yönetimi üzerindeki etkilerini ne kadar net gözlemleyebiliyoruz?\n\nSeksen aşırı kilolu katılımcıyı kapsayan 24 haftalık randomize kontrollü çalışmada, 500 kcal/gün enerji açığı sağlayan ve farklı lif ile süt ürünü içeriklerine sahip diyetlerin kilo kaybı yanıtları incelendi (52 katılımcı tamamladı, başlangıçtaki bakteri oranlarına göre gruplandırma yapıldı).\n\nAraştırma sonuçlarına göre, birden fazla değişkene göre ayarlama yapıldıktan sonra, yüksek bakteri oranına sahip bireyler günde 30 gramdan fazla lif tükettiklerinde, düşük bakteri oranına sahip bireylere kıyasla 8,3 kg (%95 güven aralığı 5,8-10,9, p < 0,001) daha fazla vücut ağırlığı kaybetti. Bu veriler randomize kontrollü çalışmalara dayanır; ancak sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, diyet alımının 7 günlük diyet kayıtlarına dayanmasıdır.\n\nBenim çıkarımım, beslenme düzenini tek tip gıdalara indirgememek. Haftalık planınıza tam tahıllar veya sebze çeşitliliğini kademeli olarak dahil edebilirsiniz.\n\n#Beslenme #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/29777234/",
+      "title": "Mikrobiyota ve Diyet Lifi",
+      "stat": "8,3 kg",
+      "stat_label": "Yüksek lif tüketimiyle ek kilo kaybı farkı",
+      "finding": "Yüksek bakteri oranına sahip bireyler yüksek lifli diyetle 8,3 kg daha fazla kilo kaybetti.",
+      "interpretation": "Lif alımı mikrobiyota profiline göre kilo kaybı yanıtını etkileyebilir.",
+      "limitation": "Çalışmanın bir kısıtlılığı, diyet alımının 7 günlük diyet kayıtlarına dayanmasıdır.",
+      "skip": false,
+      "pmid": "29777234",
+      "source_title": "Prevotella-to-Bacteroides ratio predicts body weight and fat loss success on 24-week diets varying in macronutrient composition and dietary fiber: results from a post-hoc analysis.",
+      "year": "2019",
+      "due": "2026-12-22T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
