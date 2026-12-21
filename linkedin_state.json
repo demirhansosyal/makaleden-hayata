@@ -1283,6 +1283,21 @@
       "due": "2026-12-22T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b28ef65540cbc61c8dfa674"
+    },
+    {
+      "text": "İlerleyen yaşla birlikte kas kütlesinin korunması sürecini ele alırken, genellikle sadece antrenman rutinlerine odaklanıyoruz; peki hareket miktarının bu tablodaki rolünü ne kadar net gözlemleyebiliyoruz?\n\nYaşlı bireylerde fiziksel aktivite ile sarkopeni arasındaki ilişkiyi inceleyen sistematik bir derleme ve meta-analiz, PubMed, Scopus, EBSCO host ve ScienceDirect veri tabanlarında yapılan taramalar sonucu belirlenen 25 çalışmayı (kesitsel ve kohort tasarımlı) değerlendirdi.\n\nAraştırma sonuçlarına göre, meta-analiz fiziksel aktivitenin ilerleyen yaşlarda sarkopeni edinme olasılığını (odds ratio [OR] = 0,45; %95 güven aralığı 0,37-0,55) azalttığını gösterdi. Metrikteki oran, iki grup arasındaki olasılık kıyaslamasını veren bir istatistiksel orandır; mutlak risk veya olasılık değildir. Bu veriler kesitsel ve kohort çalışmalarına dayanır; dolayısıyla gözlemsel nitelikte olup yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, incelenen makalelerin farklı popülasyon yapıları barındırmasıdır.\n\nBenim çıkarımım, hareket rutinini sadece bir performans hedefi olarak görmemek. Günlük planınıza ekleyeceğiniz kısa yürüyüş molalarıyla aktivite hacminizi kademeli olarak destekleyebilirsiniz.\n\n#SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/28553092/",
+      "title": "Yaşlılıkta Sarkopeni ve Fiziksel Aktivite İlişkisi",
+      "stat": "OR = 0,45",
+      "stat_label": "Sarkopeni Gelişme Olasılığı (%95 GA 0,37-0,55)",
+      "finding": "Fiziksel aktivite, ilerleyen yaşlarda sarkopeni edinme olasılığını azaltmaktadır (OR = 0,45; %95 GA 0,37-0,55).",
+      "interpretation": "Fiziksel aktiviteyi günlük rutine kademeli olarak dahil etmek, ilerleyen yaşlarda kas sağlığını korumaya yardımcı olabilir.",
+      "limitation": "Dahil edilen çalışmaların farklı popülasyon yapıları barındırması.",
+      "skip": false,
+      "pmid": "28553092",
+      "source_title": "Relationship between sarcopenia and physical activity in older people: a systematic review and meta-analysis.",
+      "year": "2017",
+      "due": "2026-12-23T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
