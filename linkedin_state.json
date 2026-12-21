@@ -1299,6 +1299,21 @@
       "due": "2026-12-23T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b28efc35553792e3014d994"
+    },
+    {
+      "text": "Uyku süresinin sağlık üzerindeki etkilerini değerlendirirken, genellikle sadece gece kaç saat uyuduğumuza odaklanıyoruz; peki bu sürenin genel sağlık riskleriyle ilişkisini ne kadar net gözlemleyebiliyoruz?\n\nYetişkinleri kapsayan 40 prospektif kohort çalışmasını (2.200.425 katılımcı ve 271.507 ölüm) inceleyen kapsamlı bir esnek non-lineer meta-regresyon çalışması, uyku süresi ile tüm nedenlere bağlı ölüm riski arasındaki doza bağlı ilişkiyi değerlendirdi.\n\nAraştırma sonuçlarına göre, 7 saatlik uyku süresi referans alındığında, hem kısa hem de uzun uyku sürelerinin tüm nedenlere bağlı ölüm riskinde artış ile ilişkili olduğu saptandı (örneğin 10 saatlik uyku için tehlike oranı [HR] = 1,25; %95 güven aralığı 1,22-1,28). Tehlike oranı (HR), gözlemsel çalışmaların izlem süresi boyunca gruplar arasındaki olay hızlarının oranını gösteren bir istatistiksel ölçüttür; mutlak risk veya olasılık değildir ve bu çalışmalar gözlemsel nitelikte olup yalnızca birliktelik gösterir, nedensellik kanıtlamaz. Bu veriler prospektif kohort çalışmalarına dayanır; dolayısıyla sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların farklı popülasyon yapıları ve uyku süresi kategorileri barındırmasıdır.\n\nBenim çıkarımım, uyku düzenini tek bir sayıya indirgememek. Haftalık rutininizde uyku ve uyanma saatlerinizi kademeli olarak sabitleyerek dinlenme kalitenizi destekleyebilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/27067616/",
+      "title": "Uyku Süresi ve Ölüm Riski İlişkisi",
+      "stat": "HR = 1,25",
+      "stat_label": "10 saat uyku için tüm nedenlere bağlı ölüm tehlike oranı (7 saate kıyasla)",
+      "finding": "10 saatlik uyku süresi, 7 saate kıyasla tüm nedenlere bağlı ölüm riskinde artış ile ilişkilendirilmiştir (HR = 1,25; %95 CI 1,22-1,28).",
+      "interpretation": "Gözlemsel veriler uyku süresinin uzunluğunun sağlıkla ilişkili olabileceğini gösterir ancak nedensellik kanıtlamaz.",
+      "limitation": "Analiz edilen prospektif kohort çalışmalarının farklı popülasyon yapıları ve uyku kategorileri barındırması.",
+      "skip": false,
+      "pmid": "27067616",
+      "source_title": "Sleep duration and risk of all-cause mortality: A flexible, non-linear, meta-regression of 40 prospective cohort studies.",
+      "year": "2017",
+      "due": "2026-12-23T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
