@@ -1347,6 +1347,21 @@
       "due": "2026-12-24T18:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b2a40862d3c6270e2be3f2f"
+    },
+    {
+      "text": "Uyku süresinin sağlık üzerindeki etkilerini değerlendirirken, genellikle sadece gece kaç saat uyuduğumuza odaklanıyoruz; peki bu sürenin genel sağlık riskleriyle ilişkisini ne kadar net gözlemleyebiliyoruz?\n\nYaşlı bireyleri kapsayan prospektif kohort çalışmalarını inceleyen sistematik bir derleme ve meta-analiz, 60 yaş ve üzerindeki katılımcılarda kısa ve uzun uyku süresinin tüm nedenlere bağlı ve kardiyovasküler ölüm ile ilişkilerini değerlendirdi (27 kohort çalışma, 70.000'den fazla katılımcı ve 3.4 ila 35 yıl izlem).\n\nAraştırma sonuçlarına göre, uzun uyku süresinin referans kategoriye kıyasla tüm nedenlere bağlı ölüm riskinde artış ile ilişkili olduğu saptandı (göreli risk [RR] = 1,33; %95 güven aralığı 1,24 ila 1,43). Göreli risk (RR), iki grup arasındaki olay görülme oranını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler gözlemsel kohort çalışmalarına dayanır; dolayısıyla yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın bir kısıtlılığı, analiz edilen çalışmaların farklı popülasyon yapıları barındırmasıdır.\n\nBenim çıkarımım, uyku düzenini tek bir sayıya indirgememek. Haftalık rutininizde uyku ve uyanma saatlerinizi kademeli olarak sabitleyerek dinlenme kalitenizi destekleyebilirsiniz.\n\n#Uyku #SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26888725/",
+      "title": "Yaşlı Bireylerde Uyku Süresi ve Ölüm İlişkisi",
+      "stat": "RR 1,33",
+      "stat_label": "Uzun uyku süresi ve tüm nedenlere bağlı ölüm ilişkisi (95% GA 1,24-1,43)",
+      "finding": "Uzun uyku süresi, referans kategoriye kıyasla tüm nedenlere bağlı ölüm riskinde artış ile ilişkilidir (RR 1,33; 95% GA 1,24-1,43).",
+      "interpretation": "Bu veriler gözlemsel çalışmalara dayanır, yalnızca birliktelik gösterir ve doğrudan atletik performansa uyarlanamaz.",
+      "limitation": "Analiz edilen çalışmaların farklı popülasyon yapıları barındırması çalışmanın bir kısıtlılığıdır.",
+      "skip": false,
+      "pmid": "26888725",
+      "source_title": "Sleep duration and mortality in the elderly: a systematic review with meta-analysis.",
+      "year": "2016",
+      "due": "2026-12-25T09:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
