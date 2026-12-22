@@ -1331,6 +1331,21 @@
       "due": "2026-12-24T09:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b299a14365ff227253f67b9"
+    },
+    {
+      "text": "İlerleyen yaşla birlikte hareket miktarını korumak ve sedanter yaşamı yönetmek modern süreçlerde sıkça ele alınan bir konu; peki düşük doz fiziksel aktivitenin uzun vadeli sağlık yansımalarını ne kadar net gözlemleyebiliyoruz?\n\n60 yaş ve üzerindeki bireyleri kapsayan prospektif kohort çalışmalarını inceleyen bir sistematik derleme ve meta-analiz, orta ila şiddetli fiziksel aktivitenin tüm nedenlere bağlı ölüm riski üzerindeki etkilerini değerlendirdi (9 kohort çalışma, toplam 122.417 katılımcı, ortalama 9,8 yıl izlem ve 18.122 ölüm).\n\nAraştırma sonuçlarına göre, düşük doz orta ila şiddetli fiziksel aktivite (1-499 MET-dakika/hafta), referans olarak alınan inaktif gruba kıyasla ölüm riskinde anlamlı bir azalma ile ilişkili bulundu (göreli risk [RR] = 0,78; %95 güven aralığı 0,71 ila 0,87; p < 0,0001). Göreli risk (RR), iki grup arasındaki olay görülme oranını kıyaslayan istatistiksel bir orandır; mutlak risk veya olasılık değildir. Bu veriler prospektif kohort çalışmalarına dayanır; dolayısıyla gözlemsel nitelikte olup yalnızca birliktelik gösterir, nedensellik kanıtlamaz ve bu sonuçlar doğrudan atletik performansa uyarlanamaz. Çalışmanın temel bir kısıtlılığı, analiz edilen kohort çalışmalarının farklı popülasyon yapıları barındırmasıdır.\n\nBenim çıkarımım, hareket rutinini yoğunluk odaklı bir görev olarak görmemek. Günlük hayatınıza ekleyeceğiniz kısa ve düzenli yürüyüş molalarıyla aktivite hacminizi kademeli olarak artırabilirsiniz.\n\n#SporBilimi #MakaledenHayata\n\nMakale: https://pubmed.ncbi.nlm.nih.gov/26238869/",
+      "title": "Düşük Doz Aktivite ve Yaşlılarda Ölüm Riski",
+      "stat": "%22",
+      "stat_label": "Ölüm Riskinde Azalma (Düşük Doz MVPA, RR=0,78)",
+      "finding": "Düşük doz orta ila şiddetli fiziksel aktivite, inaktif gruba kıyasla ölüm riskinde %22 azalma ile ilişkilidir (RR=0,78, 95% CI 0,71-0,87, p<0,0001).",
+      "interpretation": "Düşük doz aktivite, inaktiflere kıyasla ölüm riskinde azalma ile ilişkilidir; ancak bu gözlemsel bulgu nedensellik kanıtlamaz.",
+      "limitation": "Çalışmanın temel bir kısıtlılığı, analiz edilen kohort çalışmalarının farklı popülasyon yapıları barındırmasıdır.",
+      "skip": false,
+      "pmid": "26238869",
+      "source_title": "Even a low-dose of moderate-to-vigorous physical activity reduces mortality by 22% in adults aged ≥60 years: a systematic review and meta-analysis.",
+      "year": "2015",
+      "due": "2026-12-24T18:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "baseline": {
