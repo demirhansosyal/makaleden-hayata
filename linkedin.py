@@ -215,6 +215,25 @@ def main():
  args=parser.parse_args()
  if not 1<=args.count<=10:parser.error('count must be 1-10')
  for _ in range(args.count if args.mode=='publish' else 1):
-  if run_one(args.mode) is not True:break
+  if run_one(args.mode) is not True:break# Natural, varied referrals; preserve the original research link and claims.
+_draw_card_branded = draw_card
+def draw_card(c, path):
+ due = datetime.fromisoformat(c['due'])
+ slot = (due.toordinal() * 2 + (due.hour == 18)) % 6
+ calls = [
+  'Beslenme danismanligi yaklasimimi ve programlari https://www.demirhaneren.com uzerinden inceleyebilirsiniz.',
+  'Beslenme uzerine diger paylasimlarim ve iletisim icin Instagram: https://www.instagram.com/demirhaneren/',
+  'Beslenme sureciniz hakkinda bilgi almak icin web sitemden iletisime gecebilirsiniz: https://www.demirhaneren.com',
+  'Instagram paylasimlarima da goz atabilirsiniz: https://www.instagram.com/demirhaneren/',
+  'Danismanlik programlari ve iletisim bilgileri: https://www.demirhaneren.com',
+  ''
+ ]
+ calls = [t.replace('danismanligi','danışmanlığı').replace('yaklasimimi','yaklaşımımı').replace('programlari','programları').replace('uzerinden','üzerinden').replace('uzerine','üzerine').replace('diger','diğer').replace('paylasimlarim','paylaşımlarım').replace('iletisim','iletişim').replace('sureciniz','süreciniz').replace('hakkinda','hakkında').replace('icin','için').replace('iletisime','iletişime').replace('gecebilirsiniz','geçebilirsiniz').replace('goz','göz').replace('Danismanlik','Danışmanlık') for t in calls]
+ if calls[slot] and 'demirhaneren.com' not in c['text'] and 'instagram.com/demirhaneren' not in c['text']:
+  c['text'] += '\n\n' + calls[slot]
+ if len(c['text']) > 2900:raise ValueError('LinkedIn length with referral')
+ return _draw_card_branded(c, path)
+
+
 
 if __name__=='__main__':main()
