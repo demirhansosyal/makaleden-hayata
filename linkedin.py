@@ -1,5 +1,5 @@
 """LinkedIn channel isolated from the existing X pipeline. Secrets stay in Actions."""
-import argparse, json, os, re, subprocess
+import argparse, json, os, re, subprocess, time
 from datetime import datetime,timedelta
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
@@ -11,6 +11,23 @@ CHANNEL='6ade035b2f1f5ed648c89cf3'
 a.CHANNEL=CHANNEL
 a.STATE=ROOT/'linkedin_state.json'
 a.MEDIA=ROOT/'linkedin_media'
+# LinkedIn-only read throttling. Mutations are NEVER retried or cached.
+_buffer_request = a.buffer
+_buffer_reads = {}
+def linkedin_buffer(query):
+ read = query.lstrip().startswith(('{', 'query'))
+ static = read and ('account{' in query or 'channels(input:' in query)
+ if static and query in _buffer_reads:return _buffer_reads[query]
+ for attempt in range(3 if read else 1):
+  try:
+   result = _buffer_request(query)
+   if static:_buffer_reads[query] = result
+   return result
+  except a.APIError as error:
+   if getattr(error, 'status', None) != 429 or not read or attempt == 2:raise
+   time.sleep(20 * (attempt + 1))
+a.buffer = linkedin_buffer
+
 START='2026-11-01'
 EVENING_START='2026-10-26'
 MONITOR_FROM='2026-11-09T18:00:00+03:00' # Repaired publishing window; known earlier gaps are not retried.
@@ -76,11 +93,11 @@ def create(article,recent):
  return c
 
 def draw_card(c,path):
- im=Image.new('RGB',(1200,1500),'#f4f1e9');d=ImageDraw.Draw(im)
+ im=Image.new('RGB',(1200,1500),'#F3EFE3');d=ImageDraw.Draw(im)
  fontdir=Path('/usr/share/fonts/truetype/dejavu')
  if not fontdir.exists():fontdir=Path('/System/Library/Fonts/Supplemental')
  def font(n,b=False):return ImageFont.truetype(str(fontdir/(('DejaVuSans-Bold.ttf' if b else 'DejaVuSans.ttf') if 'dejavu' in str(fontdir) else ('Arial Bold.ttf' if b else 'Arial.ttf'))),n)
- def block(t,x,y,w,n,lines,color='#102b3a',bold=False):
+ def block(t,x,y,w,n,lines,color='#09111F',bold=False):
   while n>=20:
    f=font(n,bold);out=[];line=''
    for word in t.split():
@@ -94,22 +111,25 @@ def draw_card(c,path):
    n-=2
   else:raise ValueError('Card overflow')
   for i,line in enumerate(out):d.text((x,y+i*(n+12)),line,font=f,fill=color)
- d.rectangle((0,0,1200,435),fill='#102b3a')
- d.rectangle((65,65,73,102),fill='#cfb06e')
- block('MAKALEDEN HAYATA',95,65,1040,28,1,'#cfb06e',True)
- block(c['title'],65,140,1060,62,3,'#faf7ee',True)
- block('BİLİMSEL BULGU / GÜNLÜK YORUM',65,365,1060,23,1,'#8accc2')
- d.rounded_rectangle((65,485,1135,820),24,fill='#dcece6')
- block(c['stat'],100,510,1000,100,1,'#076e67',True)
+ d.rectangle((0,0,1200,435),fill='#09111F')
+ d.rectangle((65,65,73,102),fill='#C8AA6E')
+ block('MAKALEDEN HAYATA',95,65,1040,28,1,'#C8AA6E',True)
+ block(c['title'],65,140,1060,62,3,'#F3EFE3',True)
+ block('BİLİMSEL BULGU / GÜNLÜK YORUM',65,365,1060,23,1,'#C8AA6E')
+ d.rounded_rectangle((65,485,1135,820),24,fill='#E7DFCE')
+ block(c['stat'],100,510,1000,100,1,'#09111F',True)
  block(c['stat_label'],100,665,1000,37,3,bold=True)
  block(c['finding'],65,865,1070,35,3,bold=True)
- d.line((65,1020,1135,1020),fill='#b9c9c4',width=2)
+ d.line((65,1020,1135,1020),fill='#C8AA6E',width=2)
  block(c['interpretation'],65,1055,1070,31,3)
- block(c['limitation'],65,1190,1070,25,3,'#52656d')
- d.rectangle((0,1340,1200,1500),fill='#102b3a')
- block('KAYNAK '+str(c['year'])+' · PMID '+c['pmid'],65,1380,630,23,2,'#d7e5e1')
- block('Uzm. Dyt. Demirhan Eren',65,1435,730,27,1,'#cfb06e',True)
- logo=Image.open(ROOT/'linkedin_logo.png').convert('RGB');logo.thumbnail((155,140));im.paste(logo,(990,1350))
+ block(c['limitation'],65,1190,1070,25,3,'#555B63')
+ d.rectangle((0,1340,1200,1500),fill='#09111F')
+ block('KAYNAK '+str(c['year'])+' · PMID '+c['pmid'],65,1380,630,23,2,'#F3EFE3')
+ block('Uzm. Dyt. Demirhan Eren',65,1435,730,27,1,'#C8AA6E',True)
+ logo=Image.open(ROOT/'linkedin_logo.png').convert('RGB')
+ # Use the existing DE monogram, excluding duplicate wordmark/blank margins.
+ logo=logo.crop((int(logo.width*.25),int(logo.height*.25),int(logo.width*.77),int(logo.height*.61)))
+ logo.thumbnail((145,110));im.paste(logo,(980,1360))
  im.save(path)
 
 def due_date(now,occupied):
@@ -122,8 +142,8 @@ def due_date(now,occupied):
    return due
  return None
 
-def monitor(state,org):
- sent=a.posts(org,'sent');failed=a.posts(org,'error');now=datetime.now(a.TZ)
+def monitor(state,org,sent=None):
+ sent=a.posts(org,'sent') if sent is None else sent;failed=a.posts(org,'error');now=datetime.now(a.TZ)
  problems=['LinkedIn Buffer error '+p['id'] for p in failed]
  for r in state['records']:
   if r.get('status') in ('prepared','submitting'):problems.append('Uncertain LinkedIn submission '+r['due'])
@@ -142,7 +162,7 @@ def run_one(mode):
  a.MEDIA.mkdir(exist_ok=True);state=a.read_json(a.STATE,{'records':[],'baseline':{'date':'2026-10-25','followers':906,'connections':'500+','impressions7d':639}})
  org=organization();queue=a.posts(org,'scheduled')+a.posts(org,'sending');sent=a.posts(org,'sent')
  print('LinkedIn target verified; queue='+str(len(queue)))
- if mode=='monitor':return monitor(state,org)
+ if mode=='monitor':return monitor(state,org,sent)
  if mode=='check':
   if a.gemini('Return JSON {"connection":"ok"}').get('connection')!='ok':raise RuntimeError('Generation check failed')
   print('LinkedIn and free generation verified; no post created');return
