@@ -11,21 +11,15 @@ CHANNEL='6ade035b2f1f5ed648c89cf3'
 a.CHANNEL=CHANNEL
 a.STATE=ROOT/'linkedin_state.json'
 a.MEDIA=ROOT/'linkedin_media'
-# LinkedIn-only read throttling. Mutations are NEVER retried or cached.
+# LinkedIn-only static read cache; no automatic retry on quota exhaustion.
 _buffer_request = a.buffer
 _buffer_reads = {}
 def linkedin_buffer(query):
- read = query.lstrip().startswith(('{', 'query'))
- static = read and ('account{' in query or 'channels(input:' in query)
+ static = query.lstrip().startswith(('{','query')) and ('account{' in query or 'channels(input:' in query)
  if static and query in _buffer_reads:return _buffer_reads[query]
- for attempt in range(3 if read else 1):
-  try:
-   result = _buffer_request(query)
-   if static:_buffer_reads[query] = result
-   return result
-  except a.APIError as error:
-   if getattr(error, 'status', None) != 429 or not read or attempt == 2:raise
-   time.sleep(20 * (attempt + 1))
+ result = _buffer_request(query)
+ if static:_buffer_reads[query] = result
+ return result
 a.buffer = linkedin_buffer
 
 START='2026-11-01'
@@ -133,9 +127,9 @@ def draw_card(c,path):
  im.save(path)
 
 def due_date(now,occupied):
- for offset in range(8):
+ for offset in range(14):
   day=(now+timedelta(days=offset)).date()
-  for hour in (9,18):
+  for hour in (18,):
    due=datetime(day.year,day.month,day.day,hour,tzinfo=a.TZ)
    first=START if hour==9 else EVENING_START
    if day.isoformat()<first or due<now+timedelta(minutes=45) or due.isoformat(timespec='minutes') in occupied:continue
@@ -148,7 +142,7 @@ def monitor(state,org,sent=None):
  for r in state['records']:
   if r.get('status') in ('prepared','submitting'):problems.append('Uncertain LinkedIn submission '+r['due'])
   if r.get('status')=='scheduled' and datetime.fromisoformat(r['due'])<now-timedelta(minutes=45) and not any(p['id']==r['post_id'] for p in sent):problems.append('LinkedIn not confirmed sent '+r['due'])
- for hour,first in ((9,START),(18,EVENING_START)):
+ for hour,first in ((18,EVENING_START),):
   due=now.replace(hour=hour,minute=0,second=0,microsecond=0)
   if due<datetime.fromisoformat(MONITOR_FROM):continue
   if now.date().isoformat()>=first and now>=due+timedelta(minutes=45) and not any(p.get('dueAt') and datetime.fromisoformat(p['dueAt'].replace('Z','+00:00'))==due for p in sent):problems.append('LinkedIn publication not confirmed '+due.isoformat())
@@ -174,7 +168,7 @@ def run_one(mode):
    r.update(status='scheduled',post_id=found[0]['id']);checkpoint(state)
   if r.get('status')=='prepared' and mode=='publish':raise RuntimeError('Prepared record requires reconciliation; no duplicate write')
   if r.get('status') in ('prepared','scheduled'):occupied.add(datetime.fromisoformat(r['due']).isoformat(timespec='minutes'))
- if mode=='publish' and len(queue)>=6:return
+ if mode=='publish' and len(queue)>=10:return
  due=due_date(now,occupied)
  if not due:print('Seven-day horizon covered');return
  used={r['pmid'] for r in state['records'] if r.get('due','')[:10]>=(now-timedelta(days=30)).date().isoformat()};used|=RESERVED
@@ -211,15 +205,34 @@ def run_one(mode):
 def main():
  parser=argparse.ArgumentParser()
  parser.add_argument('--mode',choices=['check','preview','publish','monitor'],default='check')
- parser.add_argument('--count',type=int,default=2)
+ parser.add_argument('--count',type=int,default=1)
  args=parser.parse_args()
- if not 1<=args.count<=10:parser.error('count must be 1-10')
- for _ in range(args.count if args.mode=='publish' else 1):
-  if run_one(args.mode) is not True:break# Natural, varied referrals; preserve the original research link and claims.
+ # Only the existing 16:00 Istanbul scheduled invocation uses Buffer.
+ if os.getenv('GITHUB_EVENT_NAME')=='schedule':
+  event=a.read_json(Path(os.environ['GITHUB_EVENT_PATH']),{})
+  if event.get('schedule')!='0 13 * * *':
+   print('Quota saving: LinkedIn Buffer access once daily at 16:00 Istanbul');return
+  args.mode='publish'
+ state=a.read_json(a.STATE,{'records':[]})
+ cooldown=state.get('api_retry_after')
+ if cooldown and datetime.now(a.TZ)<datetime.fromisoformat(cooldown):
+  raise RuntimeError('Buffer quota cooldown active until '+cooldown+'; no API requests made')
+ try:
+  # One verified new evening post per run; existing records prevent duplicates.
+  run_one(args.mode)
+ except a.APIError as error:
+  if error.status==429:
+   state=a.read_json(a.STATE,{'records':[]})
+   state['api_retry_after']=(datetime.now(a.TZ)+timedelta(hours=24)).isoformat()
+   checkpoint(state)
+   raise RuntimeError('Buffer shared quota exhausted; next probe after 24h') from None
+  raise
+
+# Natural varied referrals; primary source preserved.
 _draw_card_branded = draw_card
 def draw_card(c, path):
  due = datetime.fromisoformat(c['due'])
- slot = (due.toordinal() * 2 + (due.hour == 18)) % 6
+ slot = due.toordinal() % 6
  calls = [
   'Beslenme danismanligi yaklasimimi ve programlari https://www.demirhaneren.com uzerinden inceleyebilirsiniz.',
   'Beslenme uzerine diger paylasimlarim ve iletisim icin Instagram: https://www.instagram.com/demirhaneren/',
