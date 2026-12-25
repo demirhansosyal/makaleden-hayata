@@ -889,15 +889,12 @@
     }
   ],
   "health": {
-    "checked_at": "2026-12-25T18:11:57.148695+03:00",
+    "checked_at": "2026-12-26T01:11:11.807209+03:00",
     "active_problems": [
-      "Yayımlanmayan veya doğrulanamayan saat: 2026-12-24T10:00:00+03:00",
-      "Yayımlanmayan veya doğrulanamayan saat: 2026-12-24T13:00:00+03:00",
-      "Yayımlanmayan veya doğrulanamayan saat: 2026-12-24T17:00:00+03:00",
-      "Yayımlanmayan veya doğrulanamayan saat: 2026-12-24T20:00:00+03:00",
       "Yayımlanmayan veya doğrulanamayan saat: 2026-12-25T10:00:00+03:00",
       "Yayımlanmayan veya doğrulanamayan saat: 2026-12-25T13:00:00+03:00",
-      "Yayımlanmayan veya doğrulanamayan saat: 2026-12-25T17:00:00+03:00"
+      "Yayımlanmayan veya doğrulanamayan saat: 2026-12-25T17:00:00+03:00",
+      "Yayımlanmayan veya doğrulanamayan saat: 2026-12-25T20:00:00+03:00"
     ]
   }
 }
