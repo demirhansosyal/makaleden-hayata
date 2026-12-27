@@ -910,6 +910,29 @@
       "due": "2026-12-27T17:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b30e6bd7b4f623d925eee56"
+    },
+    {
+      "thread": [
+        "1/3 Tek bir mucizevi gıdaya mı odaklanmak gerekir, yoksa tabağımızın genel kalitesini artırmak mı daha etkilidir? Günlük beslenme seçimlerimizi gözden geçirmek bazen karmaşık gelebilir.\nhttps://pubmed.ncbi.nlm.nih.gov/33067162/",
+        "2/3 3,2 milyondan fazla katılımcıyı içeren 113 çalışmanın analizinde; HEI veya DASH ölçeklerine göre en kaliteli beslenenlerin, tüm nedenlere bağlı ölüm riski %20 daha düşük bulundu.",
+        "3/3 Bana göre genel beslenme örüntüsüne odaklanmak en akılcı yol, ancak kohort verilerinin doğrudan neden-sonuç kanıtlamadığını unutmamalıyız. Sen tabağında tek gıdaya mı bakıyorsun?\nhttps://pubmed.ncbi.nlm.nih.gov/33067162/"
+      ],
+      "title": "Beslenme Kalitesi ve Hastalık Riski İlişkisi",
+      "stat": "%20 daha düşük",
+      "stat_label": "En yüksek beslenme kalitesine sahip grupta tüm nedenlere bağlı ölüm riski farkı",
+      "finding": "3,2 milyon kişiyi kapsayan derlemede yüksek kaliteli beslenme, tüm nedenlere bağlı ölüm ve kalp-damar hastalığı riskinde %20 düşüşle ilişkili bulundu.",
+      "interpretation": "Diyetinizin tek bir gıdaya değil, genel kaliteye dayanması uzun vadeli kronik hastalık risklerini azaltmada belirleyici bir rol oynayabilir.",
+      "limitation": "Çalışma gözlemsel kohort verilerine dayandığı için doğrudan neden-sonuç ilişkisi kuramaz; kanıt kalitesi orta düzeydedir.",
+      "skip": false,
+      "tweet": "Tek bir mucizevi gıdaya mı odaklanmak gerekir, yoksa tabağımızın genel kalitesini artırmak mı daha etkilidir? Günlük beslenme seçimlerimizi gözden geçirmek bazen karmaşık gelebilir.",
+      "editorial_angle": "anlaşılır sayısal karşılaştırma",
+      "pmid": "33067162",
+      "source_title": "Diet Quality as Assessed by the Healthy Eating Index, Alternate Healthy Eating Index, Dietary Approaches to Stop Hypertension Score, and Health Outcomes: A Second Update of a Systematic Review and Meta-Analysis of Cohort Studies.",
+      "year": "2020",
+      "text": "1/3 Tek bir mucizevi gıdaya mı odaklanmak gerekir, yoksa tabağımızın genel kalitesini artırmak mı daha etkilidir? Günlük beslenme seçimlerimizi gözden geçirmek bazen karmaşık gelebilir.\nhttps://pubmed.ncbi.nlm.nih.gov/33067162/",
+      "format": "three_post_thread",
+      "due": "2026-12-28T10:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "health": {
