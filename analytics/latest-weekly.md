@@ -1,4 +1,4 @@
-# Haftalık X raporu — 2026-12-21
+# Haftalık X raporu — 2026-12-28
 
 Hedef: 25 Ekim başlangıcı 683 + 2.000 net takipçi = 24 Kasım sonunda 2.683 toplam takipçi. Hedef garanti değildir.
 
@@ -19,6 +19,7 @@ Zincirlerin yalnız kök gönderi metrikleri dönüyorsa bunlar tüm zincirin to
 Bunlar değişken yaştaki ham gözlemlerdir; erken gönderiler içerik kararına dahil edilmez.
 | Gönderi | Yaş (saat) | Görüntülenme | Beğeni | Repost |
 |---|---:|---:|---:|---:|
+| 6b30e6bd7b4f623d925eee56 | 10.1 | 0 | 0 | 0 |
 
 ## İçerik kararı
 En az iki anlatım biçiminde beşer olgun ve eksiksiz ölçüm yok; planı gürültüye göre değiştirmiyoruz.
