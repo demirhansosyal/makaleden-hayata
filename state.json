@@ -934,6 +934,29 @@
       "due": "2026-12-28T10:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b318510cd21efd262c0947e"
+    },
+    {
+      "thread": [
+        "1/3 Gelir artışının ruh sağlığımızı doğrudan iyileştireceği düşüncesi çok yaygın. Peki, cebimizdeki para gerçekten zihinsel huzurumuzun anahtarı mı? Çalışma çağındaki yetişkinleri inceleyen kapsamlı bir derleme, bu karmaşık bağı anlamaya çalışıyor.\nhttps://pubmed.ncbi.nlm.nih.gov/35660213/",
+        "2/3 Araştırmalar, yoksulluktan çıkmanın etkisinin diğer gelir artışlarından daha güçlü olduğunu gösteriyor. Yoksulluğu aşanlarda ruh sağlığında 0,13, refah algısında ise 0,38 standart sapma oranında belirgin iyileşmeler kaydedilmiş durumda.",
+        "3/3 Benim bu veriden çıkardığım sonuç, gelirin iyileştirici etkisinin oldukça sınırlı olduğu. Kanıt kalitesi düşük ve sonuçlar değişken. Sence maddi imkanlardaki ani değişimler, uzun vadeli stres seviyeni ne kadar süreyle etkiliyor?\nhttps://pubmed.ncbi.nlm.nih.gov/35660213/"
+      ],
+      "title": "Gelir Değişimleri Ruh Sağlığımızı Nasıl Etkiliyor?",
+      "stat": "0,13 SD",
+      "stat_label": "Yoksulluktan kurtulanlarda ruh sağlığı iyileşme oranı",
+      "finding": "Yoksulluk sınırını aşmak, genel gelir artışlarına kıyasla ruh sağlığı ve esenlik üzerinde daha belirgin bir iyileşme ile ilişkili bulunmuştur.",
+      "interpretation": "Gelir artışı bir iyileşme ile bağlantılı olsa da, etkinin boyutu mütevazıdır ve kesin bir neden-sonuç ilişkisinden ziyade kişisel koşullara bağlıdır.",
+      "limitation": "İncelenen araştırmaların metodolojik kalitesi düşüktür; çalışmalar arasında yüksek değişkenlik ve GRADE yöntemine göre düşük kanıt kesinliği mevcuttur.",
+      "skip": false,
+      "tweet": "Gelir artışının ruh sağlığımızı doğrudan iyileştireceği düşüncesi çok yaygın. Peki, cebimizdeki para gerçekten zihinsel huzurumuzun anahtarı mı? Çalışma çağındaki yetişkinleri inceleyen kapsamlı bir derleme, bu karmaşık bağı anlamaya çalışıyor.",
+      "editorial_angle": "anlaşılır sayısal karşılaştırma",
+      "pmid": "35660213",
+      "source_title": "How do income changes impact on mental health and wellbeing for working-age adults? A systematic review and meta-analysis.",
+      "year": "2022",
+      "text": "1/3 Gelir artışının ruh sağlığımızı doğrudan iyileştireceği düşüncesi çok yaygın. Peki, cebimizdeki para gerçekten zihinsel huzurumuzun anahtarı mı? Çalışma çağındaki yetişkinleri inceleyen kapsamlı bir derleme, bu karmaşık bağı anlamaya çalışıyor.\nhttps://pubmed.ncbi.nlm.nih.gov/35660213/",
+      "format": "three_post_thread",
+      "due": "2026-12-29T20:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "health": {
