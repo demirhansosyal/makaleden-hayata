@@ -958,6 +958,29 @@
       "due": "2026-12-29T20:00:00+03:00",
       "status": "scheduled",
       "post_id": "6b33da6d816c717eb72e122e"
+    },
+    {
+      "thread": [
+        "1/3 Uykusuz bir gecenin ardından günün ilk saatlerinde zihninde beliren o ani öfke dalgası sadece yorgunluktan mı ibaret? Altmış dört çalışmayı inceleyen yeni bir derleme, uykusuzluğun duygudurum üzerindeki somut etkisini masaya yatırıyor.\nhttps://pubmed.ncbi.nlm.nih.gov/33367799/",
+        "2/3 Araştırma, uykusuzluğun olumlu duygularda büyük bir düşüşe ve olumsuz duygularda belirgin bir artışa yol açtığını gösteriyor. Tam uykusuzluk, sürenin kısıtlandığı duruma kıyasla olumsuz duyguları daha çok tetikliyor.",
+        "3/3 Benim bu veriden çıkardığım ders uykuyu feda etmenin duygu ayarımızı bozduğu yönünde çünkü çalışma yöntemi nedensellik kurmayı zorlaştırıyor. Yoğun haftalarda uyku süren azaldığında kendi duygu tepkilerindeki değişimi en çok nerede fark ediyorsun?\nhttps://pubmed.ncbi.nlm.nih.gov/33367799/"
+      ],
+      "title": "Uykusuzluk duygudurum dengesini nasıl sarsıyor?",
+      "stat": "g = -0.94",
+      "stat_label": "Uykusuzluğun olumlu duygu üzerindeki etkisi",
+      "finding": "Uykusuzluk olumlu duygularda büyük bir düşüşe, olumsuz duygularda ise orta düzeyde artışa neden oluyor.",
+      "interpretation": "Uyku kaybı zihinsel esnekliği ve duygu düzenleme kapasitesini doğrudan zayıflatıyor.",
+      "limitation": "Altmış dört çalışmanın verilerini inceleyen derleme, farklı yaş gruplarını ve uyku manipülasyonlarını kapsıyor.",
+      "skip": false,
+      "tweet": "Uykusuz bir gecenin ardından günün ilk saatlerinde zihninde beliren o ani öfke dalgası sadece yorgunluktan mı ibaret? Altmış dört çalışmayı inceleyen yeni bir derleme, uykusuzluğun duygudurum üzerindeki somut etkisini masaya yatırıyor.",
+      "editorial_angle": "yaygın bir varsayımı dikkatle düzeltme",
+      "pmid": "33367799",
+      "source_title": "The effect of sleep deprivation and restriction on mood, emotion, and emotion regulation: three meta-analyses in one.",
+      "year": "2021",
+      "text": "1/3 Uykusuz bir gecenin ardından günün ilk saatlerinde zihninde beliren o ani öfke dalgası sadece yorgunluktan mı ibaret? Altmış dört çalışmayı inceleyen yeni bir derleme, uykusuzluğun duygudurum üzerindeki somut etkisini masaya yatırıyor.\nhttps://pubmed.ncbi.nlm.nih.gov/33367799/",
+      "format": "three_post_thread",
+      "due": "2027-01-02T17:00:00+03:00",
+      "status": "prepared"
     }
   ],
   "health": {
